@@ -1,0 +1,454 @@
+part,title,kind,x,y,z,clearance
+2972.dat,Train Base  6 x 34 Split-Level,stud,-190,0,-10,0.0
+2972.dat,Train Base  6 x 34 Split-Level,stud,-190,0,10,0.0
+2972.dat,Train Base  6 x 34 Split-Level,stud,190,0,-10,0.0
+2972.dat,Train Base  6 x 34 Split-Level,stud,190,0,10,0.0
+2351.dat,Crane Arm Centre,stud,-8,-10,-150,0.0
+2351.dat,Crane Arm Centre,stud,8,-10,-150,0.0
+2351.dat,Crane Arm Centre,stud,-8,10,-150,0.0
+2351.dat,Crane Arm Centre,stud,8,10,-150,0.0
+60594.dat,Window  1 x  4 x  3 without Shutter Tabs,stud,-30,0,0,0.0
+60594.dat,Window  1 x  4 x  3 without Shutter Tabs,stud,30,0,0,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,-22,-10,-10,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,-22,-10,10,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,22,-10,-10,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,22,-10,10,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,-22,10,-10,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,-22,10,10,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,22,10,-10,0.0
+64776.dat,Die  6 Sided  2 x  2 x  2 with Rubber Frame,stud,22,10,10,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,-65,24,40,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,-65,24,60,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,65,24,40,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,65,24,60,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,-65,44,40,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,-65,44,60,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,65,44,40,0.0
+2574c01.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs,stud,65,44,60,0.0
+2684c01.dat,Monorail Motor with White Motor Unit (Complete),stud,-37,64,-10,0.0
+2684c01.dat,Monorail Motor with White Motor Unit (Complete),stud,-37,64,10,0.0
+2684c01.dat,Monorail Motor with White Motor Unit (Complete),stud,-37,84,-10,0.0
+2684c01.dat,Monorail Motor with White Motor Unit (Complete),stud,-37,84,10,0.0
+304c02.dat,Train Signal Semaphore 4.5V (Complete) Proceed Pos. Red/White,stud,-80,-321.5,0,0.0
+304c01.dat,Train Signal Semaphore 4.5V (Complete) Stop Position Red/White,stud,-80,-321.5,0,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,4,-274,110,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,4,-254,110,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,4,-234,110,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-4,-54,110,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-4,-34,110,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-4,-14,110,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,stud,4,-274,130,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,stud,4,-254,130,0.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,stud,4,-234,130,0.0
+304c06.dat,Train Signal Semaphore  4.5V (Complete) Proceed Pos. Blue/Red,stud,-80,-321.5,0,0.0
+3888ac01.dat,Vehicle Chassis 14 x  6.5 with Tow-Hook and Light-Grey  6 x 20 Wheels,stud,-62,13,-110,0.0
+3888ac01.dat,Vehicle Chassis 14 x  6.5 with Tow-Hook and Light-Grey  6 x 20 Wheels,stud,-62,13,110,0.0
+3888ac01.dat,Vehicle Chassis 14 x  6.5 with Tow-Hook and Light-Grey  6 x 20 Wheels,stud,62,13,-110,0.0
+3888ac01.dat,Vehicle Chassis 14 x  6.5 with Tow-Hook and Light-Grey  6 x 20 Wheels,stud,62,13,110,0.0
+304c05.dat,Train Signal Semaphore  4.5V (Complete) Stop Position Blue/Red,stud,-80,-321.5,0,0.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,-4,-54,110,0.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,-4,-34,110,0.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,-4,-14,110,0.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,-4,-54,110,0.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,-4,-34,110,0.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,-4,-14,110,0.0
+2683c01.dat,Monorail Motor with White Motor with Chassis and Wheels,stud,-37,64,-10,0.0
+2683c01.dat,Monorail Motor with White Motor with Chassis and Wheels,stud,-37,64,10,0.0
+2683c01.dat,Monorail Motor with White Motor with Chassis and Wheels,stud,-37,84,-10,0.0
+2683c01.dat,Monorail Motor with White Motor with Chassis and Wheels,stud,-37,84,10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,-60,0,-10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,-60,0,10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,60,0,-10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,60,0,10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,-60,20,-10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,-60,20,10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,60,20,-10,0.0
+4180c03.dat,Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole,stud,60,20,10,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,-62,48,30,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,-62,48,50,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,62,48,30,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,62,48,50,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,-62,68,30,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,-62,68,50,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,62,68,30,0.0
+u9236c02.dat,Motor Windup  4 x 10 x  3 with Red Wheels,stud,62,68,50,0.0
+304c04.dat,Train Track  4.5V Straight Tapered w/ Signal Red/White (Proceed),stud,0,-305.5,110,0.0
+304c03.dat,Train Track  4.5V Straight Tapered with Signal Red/White (Stop),stud,0,-305.5,110,0.0
+304c07.dat,Train Track  4.5V Straight Tapered with Signal Blue/Red (Stop),stud,0,-305.5,110,0.0
+304c08.dat,Train Track  4.5V Straight Tapered w/ Signal Blue/Red (Proceed),stud,0,-305.5,110,0.0
+42908.dat,Electric RC Race Buggy Motor (Complete),stud,144,-10,-10,0.0
+42908.dat,Electric RC Race Buggy Motor (Complete),stud,144,-10,10,0.0
+42908.dat,Electric RC Race Buggy Motor (Complete),stud,144,10,-10,0.0
+42908.dat,Electric RC Race Buggy Motor (Complete),stud,144,10,10,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,72,-70,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,72,-50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,72,50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,72,70,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,72,-70,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,72,-50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,72,50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,72,70,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,92,-70,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,92,-50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,92,50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-62,92,70,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,92,-70,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,92,-50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,92,50,0.0
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,62,92,70,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,-62,48,30,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,-62,48,50,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,62,48,30,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,62,48,50,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,-62,68,30,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,-62,68,50,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,62,68,30,0.0
+u9236c03.dat,Motor Windup  4 x 10 x  3 with Red Wheels and Red Key,stud,62,68,50,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,-65,24,40,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,-65,24,60,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,65,24,40,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,65,24,60,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,-65,44,40,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,-65,44,60,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,65,44,40,0.0
+74572.dat,Motor Pull Back  4 x  9 x  2 with 2 Red Wheels and Black Tyres  7/ 56 x 17 Offset Tread,stud,65,44,60,0.0
+5292c01.dat,Electric RC Race Buggy Motor Body,stud,144,-10,-10,0.0
+5292c01.dat,Electric RC Race Buggy Motor Body,stud,144,-10,10,0.0
+5292c01.dat,Electric RC Race Buggy Motor Body,stud,144,10,-10,0.0
+5292c01.dat,Electric RC Race Buggy Motor Body,stud,144,10,10,0.0
+685.dat,Maxifig Head,stud,-24,-32,0,0.13
+685.dat,Maxifig Head,stud,24,-32,0,0.13
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,11.75,-20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,11.75,0,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,11.75,20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,11.75,-20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,11.75,0,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,11.75,20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,31.75,-20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,31.75,0,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,31.75,20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,31.75,-20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,31.75,0,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,31.75,20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,51.75,-20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,51.75,0,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,-32,51.75,20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,51.75,-20,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,51.75,0,0.25
+69182.dat,Die  6 Sides  3 x  3 x  3 with Loop on One Edge,stud,32,51.75,20,0.25
+4611.dat,Door  6 x  7 Barred,stud,7,5,-92,1.0
+60598.dat,Window  2 x  4 x  3 with Square Holes,stud,-30,0,-10,1.0
+60598.dat,Window  2 x  4 x  3 with Square Holes,stud,30,0,-10,1.0
+78522.dat,Slope Brick Curved  6 x  4 Double,hole,-37.94,24,-50.36,1.94
+78522.dat,Slope Brick Curved  6 x  4 Double,hole,-37.94,24,50.36,1.94
+78522.dat,Slope Brick Curved  6 x  4 Double,hole,37.94,24,-50.36,1.94
+78522.dat,Slope Brick Curved  6 x  4 Double,hole,37.94,24,50.36,1.94
+3742.dat,Plant Flower,stud,0,0,0,1.96
+3742c01.dat,Plant Flowers (4) on Sprue,stud,-20.9,0,0,1.96
+3742c01.dat,Plant Flowers (4) on Sprue,stud,0,0,-20.9,1.96
+3742c01.dat,Plant Flowers (4) on Sprue,stud,0,0,20.9,1.96
+3742c01.dat,Plant Flowers (4) on Sprue,stud,20.9,0,0,1.96
+15341.dat,Minifig Mechanical Arm Bent with Reinforced Elbow with Clips at 90 degrees,hole,5.625,20,-14.5,2.13
+60599.dat,Door  2 x  4 x  6 Frame,stud,-30,0,-10,2.45
+60599.dat,Door  2 x  4 x  6 Frame,stud,30,0,-10,2.45
+57894.dat,Window  1 x  4 x  6 Frame with Three Panes,stud,-30,0,0,2.54
+57894.dat,Window  1 x  4 x  6 Frame with Three Panes,stud,30,0,0,2.54
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,0,-32,180,2.83
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,0,-32,180,2.83
+73697c04.dat,Train Track 12V Slotted Point Right Electric (Branching),hole,-220,-32,-180,2.83
+73697c02.dat,Train Track 12V Slotted Point Right Manual (Branching),hole,-220,-32,-180,2.83
+73697c03.dat,Train Track 12V Slotted Point Right Electric (Straight),hole,-220,-32,-180,2.83
+73696c04.dat,Train Track 12V Slotted Point Left Electric (Branching),hole,-220,-32,180,2.83
+73697c01.dat,Train Track 12V Slotted Point Right Manual (Straight),hole,-220,-32,-180,2.83
+73696c02.dat,Train Track 12V Slotted Point Left Manual (Branching),hole,-220,-32,180,2.83
+73696c03.dat,Train Track 12V Slotted Point Left Electric (Straight),hole,-220,-32,180,2.83
+73696c01.dat,Train Track 12V Slotted Point Left Manual (Straight),hole,-220,-32,180,2.83
+60596.dat,Door  1 x  4 x  6 Frame,stud,-30,0,0,2.88
+60596.dat,Door  1 x  4 x  6 Frame,stud,30,0,0,2.88
+42205.dat,Door  1 x  6 x  6 Frame,stud,-50,0,0,2.88
+42205.dat,Door  1 x  6 x  6 Frame,stud,50,0,0,2.88
+51239.dat,Window  1 x  3 x  3 Frame,stud,-20,0,0,2.88
+51239.dat,Window  1 x  3 x  3 Frame,stud,20,0,0,2.88
+6798.dat,Window  1 x  3 x  2 Frame,stud,-20,0,0,2.88
+6798.dat,Window  1 x  3 x  2 Frame,stud,20,0,0,2.88
+2656.dat,Container Cupboard  2 x  3 x  5,stud,-20,0,-10,2.89
+2656.dat,Container Cupboard  2 x  3 x  5,stud,20,0,-10,2.89
+80400a.dat,Door Frame  2 x  8 x  6,stud,-50,0,0,2.89
+80400a.dat,Door Frame  2 x  8 x  6,stud,50,0,0,2.89
+429c01.dat,Train Brick  2 x  4 Holder for Sliding Wheel Brick (Complete),stud,-10,0,-10,2.94
+429c01.dat,Train Brick  2 x  4 Holder for Sliding Wheel Brick (Complete),stud,10,0,-10,2.94
+4742.dat,Cone 4 x  4 x  2 Hollow Without Studs,hole,-20,48,-20,3.28
+4742.dat,Cone 4 x  4 x  2 Hollow Without Studs,hole,-20,48,20,3.28
+4742.dat,Cone 4 x  4 x  2 Hollow Without Studs,hole,20,48,-20,3.28
+4742.dat,Cone 4 x  4 x  2 Hollow Without Studs,hole,20,48,20,3.29
+30620.dat,Trailer Base  8 x 30 x  3.333,stud,-10,0,-10,3.64
+30620.dat,Trailer Base  8 x 30 x  3.333,stud,-10,0,10,3.64
+30620.dat,Trailer Base  8 x 30 x  3.333,stud,10,0,-10,3.64
+30620.dat,Trailer Base  8 x 30 x  3.333,stud,10,0,10,3.64
+2443.dat,Hinge Window Frame  1 x  4 x  3 with Octagonal Panel,stud,30,0,0,3.65
+3853.dat,Window  1 x  4 x  3,stud,30,0,0,3.65
+2443.dat,Hinge Window Frame  1 x  4 x  3 with Octagonal Panel,stud,-30,0,0,3.66
+3853.dat,Window  1 x  4 x  3,stud,-30,0,0,3.66
+35103.dat,Frame  2 x 16 x  6 with  3 Openings and  4 Studs on Front,stud,-110,0,-10,3.82
+35103.dat,Frame  2 x 16 x  6 with  3 Openings and  4 Studs on Front,stud,-50,0,-10,3.82
+35103.dat,Frame  2 x 16 x  6 with  3 Openings and  4 Studs on Front,stud,-30,0,-10,3.82
+35103.dat,Frame  2 x 16 x  6 with  3 Openings and  4 Studs on Front,stud,30,0,-10,3.82
+35103.dat,Frame  2 x 16 x  6 with  3 Openings and  4 Studs on Front,stud,50,0,-10,3.82
+35103.dat,Frame  2 x 16 x  6 with  3 Openings and  4 Studs on Front,stud,110,0,-10,3.82
+4319.dat,Hinge Bar  8 with Split Bar Holder,stud,0,0,130,3.85
+u9370.dat,Door  2 x  6 x  5 Frame,stud,-50,0,-10,3.86
+u9484.dat,Door  2 x  6 x  5 Frame with Lip,stud,-50,0,-10,3.86
+u9370c06.dat,"Door  2 x  6 x  5 Frame with Blue Door with 3 Panes with Yellow ""POLICE"" Sticker",stud,-50,0,-10,3.86
+u9370c05.dat,Door  2 x  6 x  5 Frame with Yellow Door with 3 Panes with Bars and Padlock Pattern,stud,-50,0,-10,3.86
+u9370c03.dat,Door  2 x  6 x  5 Frame with Yellow Door with 3 Panes,stud,-50,0,-10,3.86
+u9370c01.dat,Door  2 x  6 x  5 Frame with Blue Door with 3 Panes,stud,-50,0,-10,3.86
+u9370c04.dat,Door  2 x  6 x  5 Frame with White Door with 3 Panes,stud,-50,0,-10,3.86
+u9370c02.dat,Door  2 x  6 x  5 Frame with Red Door with 3 Panes,stud,-50,0,-10,3.86
+564c01.dat,Electric Motor  4 x 12 x  3.333 Type 1  4.5V,stud,-10,0,50,3.92
+564c01.dat,Electric Motor  4 x 12 x  3.333 Type 1  4.5V,stud,10,0,50,3.92
+564c01.dat,Electric Motor  4 x 12 x  3.333 Type 1  4.5V,stud,-10,32,-90,3.92
+564c01.dat,Electric Motor  4 x 12 x  3.333 Type 1  4.5V,stud,-10,32,90,3.92
+564c01.dat,Electric Motor  4 x 12 x  3.333 Type 1  4.5V,stud,10,32,-90,3.92
+564c01.dat,Electric Motor  4 x 12 x  3.333 Type 1  4.5V,stud,10,32,90,3.92
+92198c01.dat,Figure Friends Girl/Woman Template,hole,0,-110,0.9,3.92
+564c02.dat,Electric Motor  4 x 12 x  3.333 Type 1 12V,stud,-10,0,50,3.92
+564c02.dat,Electric Motor  4 x 12 x  3.333 Type 1 12V,stud,10,0,50,3.92
+564c02.dat,Electric Motor  4 x 12 x  3.333 Type 1 12V,stud,-10,32,-90,3.92
+564c02.dat,Electric Motor  4 x 12 x  3.333 Type 1 12V,stud,-10,32,90,3.92
+564c02.dat,Electric Motor  4 x 12 x  3.333 Type 1 12V,stud,10,32,-90,3.92
+564c02.dat,Electric Motor  4 x 12 x  3.333 Type 1 12V,stud,10,32,90,3.92
+33464.dat,Minifig Baby Head with Neck,hole,0,0,0,3.92
+73125.dat,Minifig Baby Head Grogu,hole,0,0,0,3.92
+100662.dat,Minifig Baby Head with Space Helmet and Air Tanks,hole,0,0,0,3.92
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-10,0,-50,3.92
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,10,0,-50,3.92
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,-10,48,-90,3.92
+579c03.dat,Electric Train Motor  4.5V  4 x 12 x  4 Black Base Red Wheels,stud,10,48,-90,3.92
+187c01.dat,Electric Train Pole Reverser (Complete),stud,-10,0,-60,3.92
+187c01.dat,Electric Train Pole Reverser (Complete),stud,10,0,-60,3.92
+579c02.dat,Electric Train Motor  4.5V  4 x 12 x  4 with Black Base,stud,-10,0,-50,3.92
+579c02.dat,Electric Train Motor  4.5V  4 x 12 x  4 with Black Base,stud,10,0,-50,3.92
+579c02.dat,Electric Train Motor  4.5V  4 x 12 x  4 with Black Base,stud,-10,48,-90,3.92
+579c02.dat,Electric Train Motor  4.5V  4 x 12 x  4 with Black Base,stud,10,48,-90,3.92
+579c01.dat,Electric Train Motor  4.5V  4 x 12 x  4,stud,-10,0,-50,3.92
+579c01.dat,Electric Train Motor  4.5V  4 x 12 x  4,stud,10,0,-50,3.92
+579c01.dat,Electric Train Motor  4.5V  4 x 12 x  4,stud,-10,48,-90,3.92
+579c01.dat,Electric Train Motor  4.5V  4 x 12 x  4,stud,10,48,-90,3.92
+2549.dat,Rope Bridge (needs work),hole,-30,24,-150,4.0
+2549.dat,Rope Bridge (needs work),hole,-30,24,150,4.0
+2549.dat,Rope Bridge (needs work),hole,30,24,-150,4.0
+2549.dat,Rope Bridge (needs work),hole,30,24,150,4.0
+736c01.dat,Train Base  6 x 16 Type 1 with Red Wheels (Complete),stud,-62,42,-100,4.0
+736c01.dat,Train Base  6 x 16 Type 1 with Red Wheels (Complete),stud,-62,42,100,4.0
+736c01.dat,Train Base  6 x 16 Type 1 with Red Wheels (Complete),stud,62,42,-100,4.0
+736c01.dat,Train Base  6 x 16 Type 1 with Red Wheels (Complete),stud,62,42,100,4.0
+277.dat,Wheelbarrow Wheels with Red Axle,stud,-47,0,0,4.0
+277.dat,Wheelbarrow Wheels with Red Axle,stud,47,0,0,4.0
+122c02.dat,Plate  2 x  2 with White Wheels (Complete),stud,-36,6,0,4.0
+122c02.dat,Plate  2 x  2 with White Wheels (Complete),stud,36,6,0,4.0
+122c01.dat,Plate  2 x  2 with Red Wheels (Complete),stud,-36,6,0,4.0
+122c01.dat,Plate  2 x  2 with Red Wheels (Complete),stud,36,6,0,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-4,-274,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-4,-254,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-4,-234,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-12,-54,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,4,-54,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-12,-34,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,4,-34,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,-12,-14,110,4.0
+862ac02.dat,Train Track 12V Slotted Straight with Isolation and Signal Light Grey,hole,4,-14,110,4.0
+42073c01.dat,Motor Windup  2 x  6 x  2.333 with 1L Milky_White Axle (Complete),stud,14,26,-40,4.0
+42073c02.dat,Motor Windup  2 x  6 x  2.333 with Raised Shaft Base and 1.2L Milky_White Axle (Complete),stud,19,26,-40,4.0
+270c01.dat,Train Base  6 x 12 Type 1 with Red Wheels (Complete),stud,-62,42,-70,4.0
+270c01.dat,Train Base  6 x 12 Type 1 with Red Wheels (Complete),stud,-62,42,70,4.0
+270c01.dat,Train Base  6 x 12 Type 1 with Red Wheels (Complete),stud,62,42,-70,4.0
+270c01.dat,Train Base  6 x 12 Type 1 with Red Wheels (Complete),stud,62,42,70,4.0
+3137c01.dat,Brick  2 x  2 with Red Wheels (Complete),stud,-36,22,0,4.0
+3137c01.dat,Brick  2 x  2 with Red Wheels (Complete),stud,36,22,0,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,-12,-54,110,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,4,-54,110,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,-12,-34,110,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,4,-34,110,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,-10,-32,180,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,10,-32,180,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,-12,-14,110,4.0
+u9230c01.dat,Train Track 12V Decoupler Electric (Inactive),hole,4,-14,110,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,-12,-54,110,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,4,-54,110,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,-12,-34,110,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,4,-34,110,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,0,-32,170,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,0,-32,190,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,-12,-14,110,4.0
+u9230c02.dat,Train Track 12V Decoupler Electric (Active),hole,4,-14,110,4.0
+270c02.dat,Train Base  6 x 12 Type 1 with Wheels and Magnets (Complete),stud,-62,42,-70,4.0
+270c02.dat,Train Base  6 x 12 Type 1 with Wheels and Magnets (Complete),stud,-62,42,70,4.0
+270c02.dat,Train Base  6 x 12 Type 1 with Wheels and Magnets (Complete),stud,62,42,-70,4.0
+270c02.dat,Train Base  6 x 12 Type 1 with Wheels and Magnets (Complete),stud,62,42,70,4.0
+736c02.dat,Train Base  6 x 16 Type 1 with Wheels and Magnets (Complete),stud,-62,42,-100,4.0
+736c02.dat,Train Base  6 x 16 Type 1 with Wheels and Magnets (Complete),stud,-62,42,100,4.0
+736c02.dat,Train Base  6 x 16 Type 1 with Wheels and Magnets (Complete),stud,62,42,-100,4.0
+736c02.dat,Train Base  6 x 16 Type 1 with Wheels and Magnets (Complete),stud,62,42,100,4.0
+276c01.dat,Wheelbarrow with 2 Yellow Wheels and Red Axle (Complete),stud,-47,10,0,4.0
+276c01.dat,Wheelbarrow with 2 Yellow Wheels and Red Axle (Complete),stud,47,10,0,4.0
+73697c04.dat,Train Track 12V Slotted Point Right Electric (Branching),hole,-220,-32,-190,4.0
+73697c04.dat,Train Track 12V Slotted Point Right Electric (Branching),hole,-220,-32,-170,4.0
+73697c02.dat,Train Track 12V Slotted Point Right Manual (Branching),hole,-220,-32,-190,4.0
+73697c02.dat,Train Track 12V Slotted Point Right Manual (Branching),hole,-220,-32,-170,4.0
+185c01.dat,Boat Section Middle  6 x  8 x  3.333 with Light Grey Deck,hole,-10,68,-72,4.0
+185c01.dat,Boat Section Middle  6 x  8 x  3.333 with Light Grey Deck,hole,10,68,-72,4.0
+73697c03.dat,Train Track 12V Slotted Point Right Electric (Straight),hole,-230,-32,-180,4.0
+73697c03.dat,Train Track 12V Slotted Point Right Electric (Straight),hole,-210,-32,-180,4.0
+73696c04.dat,Train Track 12V Slotted Point Left Electric (Branching),hole,-220,-32,170,4.0
+73696c04.dat,Train Track 12V Slotted Point Left Electric (Branching),hole,-220,-32,190,4.0
+73697c01.dat,Train Track 12V Slotted Point Right Manual (Straight),hole,-230,-32,-180,4.0
+73697c01.dat,Train Track 12V Slotted Point Right Manual (Straight),hole,-210,-32,-180,4.0
+73696c02.dat,Train Track 12V Slotted Point Left Manual (Branching),hole,-220,-32,170,4.0
+73696c02.dat,Train Track 12V Slotted Point Left Manual (Branching),hole,-220,-32,190,4.0
+73696c03.dat,Train Track 12V Slotted Point Left Electric (Straight),hole,-230,-32,180,4.0
+73696c03.dat,Train Track 12V Slotted Point Left Electric (Straight),hole,-210,-32,180,4.0
+73696c01.dat,Train Track 12V Slotted Point Left Manual (Straight),hole,-230,-32,180,4.0
+73696c01.dat,Train Track 12V Slotted Point Left Manual (Straight),hole,-210,-32,180,4.0
+182c01.dat,Boat Section Middle  6 x 12 x 3.333 Cargo Hold with Light Grey Deck,hole,-10,68,-112,4.0
+182c01.dat,Boat Section Middle  6 x 12 x 3.333 Cargo Hold with Light Grey Deck,hole,10,68,-112,4.0
+817c01.dat,Trailer for Legoland Car with Red Wheel Hubs (Complete),stud,-57,10,0,4.0
+817c01.dat,Trailer for Legoland Car with Red Wheel Hubs (Complete),stud,57,10,0,4.0
+185c02.dat,Boat Section Middle  6 x  8 x  3.333 with White Deck,hole,-10,68,-72,4.0
+185c02.dat,Boat Section Middle  6 x  8 x  3.333 with White Deck,hole,10,68,-72,4.0
+817c03.dat,Trailer for Legoland Car with Red Wheel Hubs (Complete) with Tyres  4/ 80 x  8 Single Smooth Type 1,stud,-57,10,0,4.0
+817c03.dat,Trailer for Legoland Car with Red Wheel Hubs (Complete) with Tyres  4/ 80 x  8 Single Smooth Type 1,stud,57,10,0,4.0
+817c04.dat,Trailer for Legoland Car with White Wheel Hubs (Complete) with Tyres  6/ 50 x  8 Offset Tread,stud,-57,10,0,4.0
+817c04.dat,Trailer for Legoland Car with White Wheel Hubs (Complete) with Tyres  6/ 50 x  8 Offset Tread,stud,57,10,0,4.0
+817c02.dat,Trailer for Legoland Car with White Wheel Hubs (Complete),stud,-57,10,0,4.0
+817c02.dat,Trailer for Legoland Car with White Wheel Hubs (Complete),stud,57,10,0,4.0
+122c06.dat,Plate  2 x  2 with White Wheels and Tyres 8/ 75 x 8 Offset Tread,stud,-36,6,0,4.0
+122c06.dat,Plate  2 x  2 with White Wheels and Tyres 8/ 75 x 8 Offset Tread,stud,36,6,0,4.0
+3137c02.dat,Brick  2 x  2 with Red Double Wheels (Complete),stud,-39,22,0,4.0
+3137c02.dat,Brick  2 x  2 with Red Double Wheels (Complete),stud,39,22,0,4.0
+122c04.dat,Plate  2 x  2 with White Wheels and Tyres 6/ 50 x 8 Offset Tread,stud,-36,6,0,4.0
+122c04.dat,Plate  2 x  2 with White Wheels and Tyres 6/ 50 x 8 Offset Tread,stud,36,6,0,4.0
+122c03.dat,Plate  2 x  2 with Red Wheels and Tyres 6/ 50 x 8 Offset Tread,stud,-36,6,0,4.0
+122c03.dat,Plate  2 x  2 with Red Wheels and Tyres 6/ 50 x 8 Offset Tread,stud,36,6,0,4.0
+122c05.dat,Plate  2 x  2 with Red Wheels and Tyres 8/ 75 x 8 Offset Tread,stud,-36,6,0,4.0
+122c05.dat,Plate  2 x  2 with Red Wheels and Tyres 8/ 75 x 8 Offset Tread,stud,36,6,0,4.0
+3137c03.dat,Brick  2 x  2 with Red Wheels (Complete) with Tyres  4/ 80 x  8 Single Smooth Type 1,stud,-36,22,0,4.0
+3137c03.dat,Brick  2 x  2 with Red Wheels (Complete) with Tyres  4/ 80 x  8 Single Smooth Type 1,stud,36,22,0,4.0
+3137c04.dat,Brick  2 x  2 with Red Double Wheels (Complete) with Tyres  3/100 x  8 Double Smooth,stud,-39,22,0,4.0
+3137c04.dat,Brick  2 x  2 with Red Double Wheels (Complete) with Tyres  3/100 x  8 Double Smooth,stud,39,22,0,4.0
+3137c05.dat,Brick  2 x  2 with Red Wheels (Complete) with Tyres  6/ 50 x  8 Offset Tread,stud,-36,22,0,4.0
+3137c05.dat,Brick  2 x  2 with Red Wheels (Complete) with Tyres  6/ 50 x  8 Offset Tread,stud,36,22,0,4.0
+73590b.dat,Hose Flexible  8.5L with Tabs,hole,-86,0,0,4.02
+73590b.dat,Hose Flexible  8.5L with Tabs,hole,86,0,0,4.03
+30478.dat,Animal Pteranodon,hole,-10,24,0,4.28
+30478.dat,Animal Pteranodon,hole,10,24,0,4.28
+4209a.dat,Hose Reel  2 x  4 x  2 Holder with Solid Studs,stud,-30,0,-10,4.33
+4209a.dat,Hose Reel  2 x  4 x  2 Holder with Solid Studs,stud,-30,0,10,4.33
+4209a.dat,Hose Reel  2 x  4 x  2 Holder with Solid Studs,stud,30,0,-10,4.33
+4209a.dat,Hose Reel  2 x  4 x  2 Holder with Solid Studs,stud,30,0,10,4.33
+44569.dat,Hinge Tile  2 x  4 with Ribs Locking with Rear Reinforcements,hole,0,8,10,4.5
+15341.dat,Minifig Mechanical Arm Bent with Reinforced Elbow with Clips at 90 degrees,hole,-5.625,20,-14.5,4.55
+4215a.dat,Panel  1 x  4 x  3,stud,-30,0,0,4.58
+4215a.dat,Panel  1 x  4 x  3,stud,30,0,0,4.58
+6086.dat,Animal Octopus,stud,-9.39,-0.45,11.11,4.68
+6086.dat,Animal Octopus,stud,9.39,-0.45,11.11,4.68
+6154.dat,Window  1 x  4 x  4 with Door and Glass Holder,hole,-20,96,0,4.71
+6154.dat,Window  1 x  4 x  4 with Door and Glass Holder,hole,20,96,0,4.71
+6647.dat,Minifig Food Dumpling,hole,0,-5,0,4.71
+18386.dat,Minifig Hips and Legs with Black Leg Extenders,hole,-10,112,10,4.75
+18386.dat,Minifig Hips and Legs with Black Leg Extenders,hole,10,112,10,4.75
+4774c01.dat,Electric Light & Sound Brick  2 x  2 x  1.333 Siren (Complete),stud,-10,0,-10,4.86
+4774c01.dat,Electric Light & Sound Brick  2 x  2 x  1.333 Siren (Complete),stud,-10,0,10,4.86
+4774c01.dat,Electric Light & Sound Brick  2 x  2 x  1.333 Siren (Complete),stud,10,0,-10,4.86
+4774c01.dat,Electric Light & Sound Brick  2 x  2 x  1.333 Siren (Complete),stud,10,0,10,4.86
+79393.dat,Tile  3 x  3 Corner Round,hole,51,8,-10,4.9
+79393.dat,Tile  3 x  3 Corner Round,hole,10,8,-51,4.91
+6169.dat,Staircase 13 x 13 x 12 Curved Open,hole,-170,288,-190,5.0
+6169.dat,Staircase 13 x 13 x 12 Curved Open,hole,-170,288,-130,5.0
+18386.dat,Minifig Hips and Legs with Black Leg Extenders,hole,-10,112,-10,5.12
+18386.dat,Minifig Hips and Legs with Black Leg Extenders,hole,-10,112,0,5.12
+18386.dat,Minifig Hips and Legs with Black Leg Extenders,hole,10,112,-10,5.12
+18386.dat,Minifig Hips and Legs with Black Leg Extenders,hole,10,112,0,5.12
+2797c01-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Retracted),hole,-10,14,-10,5.14
+2797c01-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Retracted),hole,-10,14,10,5.14
+2797c01-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Retracted),hole,10,14,-10,5.14
+2797c01-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Retracted),hole,10,14,10,5.14
+2797c01-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Extended),hole,-10,14,-10,5.14
+2797c01-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Extended),hole,-10,14,10,5.14
+2797c01-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Extended),hole,10,14,-10,5.14
+2797c01-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Extended),hole,10,14,10,5.14
+2793c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Retracted),hole,-10,14,-10,5.14
+2793c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Retracted),hole,-10,14,10,5.14
+2793c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Retracted),hole,10,14,-10,5.14
+2793c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Retracted),hole,10,14,10,5.14
+2793c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Extended),hole,-10,14,-10,5.14
+2793c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Extended),hole,-10,14,10,5.14
+2793c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Extended),hole,10,14,-10,5.14
+2793c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Extended),hole,10,14,10,5.14
+335c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Retracted),hole,-10,14,-10,5.14
+335c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Retracted),hole,-10,14,10,5.14
+335c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Retracted),hole,10,14,-10,5.14
+335c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Retracted),hole,10,14,10,5.14
+335c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Extended),hole,-10,14,-10,5.14
+335c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Extended),hole,-10,14,10,5.14
+335c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Extended),hole,10,14,-10,5.14
+335c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  6.6 with 1 Port (Extended),hole,10,14,10,5.14
+127c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Retracted),hole,-10,14,-10,5.14
+127c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Retracted),hole,-10,14,10,5.14
+127c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Retracted),hole,10,14,-10,5.14
+127c01-f1.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Retracted),hole,10,14,10,5.14
+127c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Extended),hole,-10,14,-10,5.14
+127c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Extended),hole,-10,14,10,5.14
+127c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Extended),hole,10,14,-10,5.14
+127c01-f2.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 1 Port (Extended),hole,10,14,10,5.14
+127c02-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Compressed),hole,-10,14,-10,5.14
+127c02-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Compressed),hole,-10,14,10,5.14
+127c02-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Compressed),hole,10,14,-10,5.14
+127c02-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Compressed),hole,10,14,10,5.14
+127c02-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Extended),hole,-10,14,-10,5.14
+127c02-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Extended),hole,-10,14,10,5.14
+127c02-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Extended),hole,10,14,-10,5.14
+127c02-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 without Knob (Extended),hole,10,14,10,5.14
+127c03-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Compressed),hole,-10,14,-10,5.14
+127c03-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Compressed),hole,-10,14,10,5.14
+127c03-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Compressed),hole,10,14,-10,5.14
+127c03-f1.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Compressed),hole,10,14,10,5.14
+127c03-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Extended),hole,-10,14,-10,5.14
+127c03-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Extended),hole,-10,14,10,5.14
+127c03-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Extended),hole,10,14,-10,5.14
+127c03-f2.dat,Technic Pneumatic Pump  2 x  2 x  5 with  5.5L Piston (Extended),hole,10,14,10,5.14
+2797c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 Base Type 2 and Cap,hole,-10,14,-10,5.14
+2797c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 Base Type 2 and Cap,hole,-10,14,10,5.14
+2797c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 Base Type 2 and Cap,hole,10,14,-10,5.14
+2797c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 Base Type 2 and Cap,hole,10,14,10,5.14
+2793c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports and Cap,hole,-10,14,-10,5.14
+2793c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports and Cap,hole,-10,14,10,5.14
+2793c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports and Cap,hole,10,14,-10,5.14
+2793c03.dat,Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports and Cap,hole,10,14,10,5.14
+4569.dat,Slope Brick 10  6 x  1,hole,0,16,50,5.17
+30148.dat,Minifig Camera Movie,hole,4,-50,-10,5.23
+30148.dat,Minifig Camera Movie,hole,4,-50,10,5.23
+30562.dat,Panel  4 x  4 x  6 Corner Round,hole,10,144,-70,5.23
+30562.dat,Panel  4 x  4 x  6 Corner Round,hole,70,144,-10,5.23
+6556.dat,Train Window  1 x  4 x  3 with Shutter Holes,stud,-30,0,0,5.25
+6556.dat,Train Window  1 x  4 x  3 with Shutter Holes,stud,30,0,0,5.25
+4479a.dat,Minifig Metal Detector,hole,-60.19716,0.36376,0,5.25
+44511.dat,Roof Piece  8 x 12 x 10 Half Onion Dome,hole,-50,240,-70,5.28
+44511.dat,Roof Piece  8 x 12 x 10 Half Onion Dome,hole,50,240,-70,5.28
+30562.dat,Panel  4 x  4 x  6 Corner Round,hole,50,144,-50,5.28
+4585.dat,Bracket  2 x  1 -  2 x 1 Up Centred,hole,0,8,-10,5.3
+4585.dat,Bracket  2 x  1 -  2 x 1 Up Centred,hole,0,8,10,5.3
+92947.dat,Brick  2 x  2 Round with Grille,stud,-10,0,-10,5.34
+92947.dat,Brick  2 x  2 Round with Grille,stud,-10,0,10,5.34
+92947.dat,Brick  2 x  2 Round with Grille,stud,10,0,-10,5.34
+92947.dat,Brick  2 x  2 Round with Grille,stud,10,0,10,5.34
+6143.dat,Brick  2 x  2 Round Reinforced,stud,-10,0,-10,5.34
+6143.dat,Brick  2 x  2 Round Reinforced,stud,-10,0,10,5.34
+6143.dat,Brick  2 x  2 Round Reinforced,stud,10,0,-10,5.34
+6143.dat,Brick  2 x  2 Round Reinforced,stud,10,0,10,5.34
+27266.dat,Brick  2 x  2 Round with  8 Spikes,stud,-10,0,-10,5.34
+27266.dat,Brick  2 x  2 Round with  8 Spikes,stud,-10,0,10,5.34
+27266.dat,Brick  2 x  2 Round with  8 Spikes,stud,10,0,-10,5.34
+27266.dat,Brick  2 x  2 Round with  8 Spikes,stud,10,0,10,5.34
+6086.dat,Animal Octopus,hole,30,48,-110,5.37
+6086.dat,Animal Octopus,hole,-30,48,-110,5.44
+2454a.dat,Brick  1 x  2 x  5 with Hollow Studs and Asymmetric Inner Ridges,hole,0,120,0,5.48
