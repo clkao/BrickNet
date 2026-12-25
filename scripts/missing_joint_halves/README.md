@@ -1,63 +1,35 @@
-# Parts with a missing joint half
+# Missing hinge and fixed connectors on 37 parts
 
-37 parts in catalog v1 have no label for a hinge or fixed joint, although the
-part that belongs there carries the other half. `parse_ldr` does not connect
-them. Checked against BrickNet 0.1.1 at 23ddd7b1b8759d4c0b20b2a920beef4f8129f82d.
-SHA-256 of `src/bricknet/_data/v1/labels.json.xz`:
-e9e4ef30813a94fa166bba9e407c9434df57b950ee74ab938583b9c28d8417db.
+Evidence for BrickNet 0.1.1 at 23ddd7b1b8759d4c0b20b2a920beef4f8129f82d.
+SHA-256 of `labels.json.xz`: e9e4ef30813a94fa166bba9e407c9434df57b950ee74ab938583b9c28d8417db
 
 ## Files
 
-- `full-list.tsv` — every case the search produced, not only the 37 parts.
-- `figures/` — drawings of five of the cases.
-- `render_pair.py` — the program that draws them. It needs a path to an LDraw
-  library and has no dependencies. It prints its arguments when it is called
-  with none.
-
-## full-list.tsv
-
-Columns: class, status, in the patch, part, joint, partner, rows added, source
-or reason. The `status` column states the conclusion in words. 39 rows are
-marked `in the patch = yes`. They cover 37 parts and 55 connector rows; in a
-change to `labels.json.xz`, 54 of those are new and the row for 10177b replaces
-its `hinge 3`.
-
-The classes of the 37 parts:
-
-- A: no part in v1 carries the `in` side of this subtype (3 parts).
-- B: the partner carries the half and this part has none (28 parts).
-- C: a half is at the right place with another subtype (2 parts).
-- D: one row of a pair is present and the second is missing (2 parts).
-- E: a variant lost the labels of the part it contains (2 parts).
-
-Rows marked F are turntables and hinge pairs where neither part has a half, so
-they need a new subtype. Rows marked G, `not a gap` and `read by hand` are
-cases that the search raised and that were then set aside; the status column
-says why.
+- `cases.py`: the 37 parts in 26 groups, each with a partner and a pose that fits.
+- `check_cases.py`: runs `parse_ldr` on each pair. At this commit 2 of 41 pairs are connected. With the fix, all 41 are.
+  The 2 pairs are 30027c and 30027d with 4488. They connect by a clip, and do not have the hinge that 30027b has.
+- `draw_cases.py`: draws `figures/` from the LDraw library.
+- `full-list.tsv`: all cases of the search, with the reason for each. Its 55 rows for the 37 parts are the 54 new rows and the corrected row on 10177b.
 
 ## Method
 
-The rule: in a complete LDraw assembly, a joint half has no partner, and
-another part is at that place.
+The search looked for a joint half with no partner, where another part is at that place. It used 1,701 LDraw files of assembled parts, 108 pairs that LDraw names together, and 192 positions in LDraw comments.
 
-The rule was tested against 339 pairs that join correctly today. One half was
-hidden in each. The rule found the partner in 337 of the 339. The median
-position error was 0.000 LDU, and 337 were within 2 LDU. The rule also named
-19 wrong parts, in 18 pairs, so it gives candidates and not answers.
+As a test, one half was hidden in each of 339 pairs that connect today. The rule found 337 of them. It also named 19 wrong parts, so each candidate was checked by hand. A part is in the list only if LDraw gives the position, or if the geometry gives it.
 
-On the real labels the rule gave 49 candidates. Each was read by hand, and
-about 19 were real. The 54 named pairs that do not join were also read. A row
-is in the list as `proven` only when LDraw gives the position, in an assembly
-or a `!HELP` line, or when the part has the same geometry as a part that
-already carries the half.
+- 60594: LDraw gives no correct position. The slots stop at z = 0 and the pane tabs have radius 4, so the hinge is at z = 4. On 60598 the slots stop at z = -11 and LDraw gives z = -15, which is the same relation.
+- 6580b: the tyre 6579 overlaps the wheel by 1.12 LDU. On 6580a, which already has the label, it is 1.11 LDU.
+- 30171b: the visor 2447b is clear only when it is raised by 20 to 70 degrees.
+- 64390: the pane 30046 is clear only when it is closed.
 
-Only LDraw files (CC BY 4.0) and the geometry in them were used. No other
-connector library was used.
+## Found, but not in the fix
+
+- 23 prints of 76382, such as 76382p0023, have only one of its connectors. The neck and the hands are missing.
+- 314d and 3324d both have `hinge 19 on`, and 3149d has no hinge. One side must be `in`.
+- Turntables such as 18938 with 18939, 2855 with 2856, and 3403 with 3404 have no hinge label on either part.
 
 ## Limits
 
-- No physical copy of any part was checked.
-- The search covers parts that LDraw names together. Other parts can have the
-  same gap.
-- The published graph files and the trained models were not converted or
-  tested.
+No physical parts were checked. Parts that LDraw does not name together can have the same problem. The published graphs and models were not converted or tested.
+
+The drawings are made from the LDraw Parts Library, CC BY 4.0, https://www.ldraw.org
