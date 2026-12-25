@@ -1,0 +1,459 @@
+class	status	in the patch	part	joint	partner	rows added	source or reason
+B	proven	yes	60598	hinge 17 on	60607,60608,60614	2	60598.dat HELP: door/window at +/-32 4 -15; pane 60608.dat
+B	proven	yes	60598	hinge 18 on	86210	2	60598.dat HELP: glass 86210 at 0 8 -15 or 0 60 -15
+B	proven	yes	60594	hinge 17 on	60607,60608,60614	2	60594.dat: slot z 0..7 with its stop at z 0; 60608.dat and 60614.dat: tab radius 4, so the pivot is at z 4
+B	proven	yes	60594	hinge 18 on	86210	2	60594.dat: slot z 0..7 with its stop at z 0; 86210.dat KEYWORDS: 60594; same depth as the panes, as in 60598
+C	proven	yes	60806	hinge 17 on	60607,60608,60614	2	60806.dat HELP: window/door at +/-32 8.5 -11, turn 41.424 about X
+B	proven	yes	64390	hinge 31 on	30045,30046	1	64390.dat HELP: 30046.dat at 50 -20.75 -5
+B	proven	yes	u9484	hinge 41 on	u9371	1	u9484.dat contains u9370.dat unmoved; u9371.dat HELP: -45 8 -13
+B	proven	yes	30027c	hinge 3 on	4488	1	30027c.dat has the hole wpinhol2.dat at the same place as 30027b.dat
+B	proven	yes	30027d	hinge 3 on	4488	1	30027d.dat has the hole wpinhol2.dat at the same place as 30027b.dat
+B	proven	yes	98288	hinge 8 on	3464b	1	98288.dat HELP: front wheel y=5.25, z=-40
+D	proven	yes	4480c01	hinge 8 on	3464b	1	4480c02.dat, 4480c04.dat, 4480c05.dat: rear wheel at 0 30 0
+B	proven	yes	37702	hinge 27 in	24093	1	37702c01.dat and 37702.dat HELP: 24093.dat at 0 42 -6
+B	proven	yes	37702p01	hinge 27 in	24093	1	37702c01.dat and 37702.dat HELP: 24093.dat at 0 42 -6
+C	proven	yes	10177b	hinge 1 on	3815b	1	10679.dat: on hips 3815b.dat, as 3816c.dat
+E	proven	yes	3817cpde2	hinge 1 on	3815b	1	73200bpde2.dat: on hips 3815b.dat; same subparts as 3817c.dat
+B	proven	yes	43370	hinge 0 on	43368,43369	2	43418-f1.dat, 43418-f2.dat: arms 43368 and 43369 at -/+15.552 9 0, as 973.dat
+B	proven	yes	6954	hinge 4 on	3820	1	6954.dat HELP: 3820.dat at -20.0294 0 -11.5008; u9090.dat
+B	proven	yes	6954p01	hinge 4 on	3820	1	6954.dat HELP: 3820.dat at -20.0294 0 -11.5008; u9090.dat
+B	proven	yes	6954p02	hinge 4 on	3820	1	6954.dat HELP: 3820.dat at -20.0294 0 -11.5008; u9090.dat
+B	proven	yes	67906	hinge 4 on	3820	1	67906.dat HELP: 3820.dat at 6.986 11.843 0
+B	proven	yes	67906p01	hinge 4 on	3820	1	67906.dat HELP: 3820.dat at 6.986 11.843 0
+B	proven	yes	76409	hinge 14 on	30456	1	76409c01.dat: tail 30456.dat at 0 50 70
+B	proven	yes	35458	hinge 5 in	46304	1	35458.dat HELP: dimples at y=7.75 z=0.5; 46304.dat HELP
+B	proven	yes	30171b	hinge 5 in	2447b	1	30171b.dat HELP: hinge point y=8 z=-1
+B	proven	yes	61189	hinge 5 in	61190f	1	61190f.dat HELP: y=1.3 on 61189; dimples of 61189.dat at z=0
+B	proven	yes	61189ps0	hinge 5 in	61190f	1	61190f.dat HELP: y=1.3 on 61189; dimples of 61189.dat at z=0
+B	proven	yes	61189ps1	hinge 5 in	61190f	1	61190f.dat HELP: y=1.3 on 61189; dimples of 61189.dat at z=0
+B	proven	yes	61189ps2	hinge 5 in	61190f	1	61190f.dat HELP: y=1.3 on 61189; dimples of 61189.dat at z=0
+D	proven	yes	30639p02	hinge 2 in	44302a	1	30639p02.dat and 30639.dat contain s/30639s01.dat unmoved
+B	proven	yes	3464b	fixed 4 in	3641,59895	2	3464c01.dat, 3464c03.dat: tyres 3641 and 59895
+B	proven	yes	4265a	fixed 4 in	3641,4084	2	4265ac01.dat: tyre 4084; 4265ac02.dat
+B	proven	yes	6577	fixed 4 in	3641	2	6577c01.dat: tyre 3641
+B	proven	yes	32123a	fixed 4 in	59895	2	32123ac01.dat: tyre 59895
+B	proven	yes	32123b	fixed 4 in	59895	2	32123b.dat has the groove t04i2500.dat of 32123a.dat at the same place
+B	proven	yes	6580b	fixed 23 in	6579	2	6580bc01.dat: tyre 6579
+A	proven	yes	22969a	fixed 14 in	32298	2	22969ac01.dat, 22969ac02.dat: tyre 32298
+A	proven	yes	35	fixed 31 in	36	2	35c01.dat: tyre 36 at 0 0 -2
+A	proven	yes	715	fixed 31 in	36	2	715c01.dat, 715c02.dat: tyre 36 at 0 0 -2
+E	proven	yes	4266d01	fixed 22 in	2857	2	4266d01.dat contains 4266.dat unmoved
+C	probable	no	314d,3324d,3149d	hinge 19	each other		314d and 3324d both have the half "on" and 3149d has no hinge; which part gets the half "in" is a choice of the maintainers
+C	proven	no	10177b	hinge 3 on	3815b		the kit file only adds rows, so the wrong hinge 3 stays in the kit; the BrickNet patch moves it to hinge 1
+E	proven	no	76382p0023	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p31	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p32	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p35	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p36	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p37	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p38	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p39	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p40	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p41	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p42	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p43	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p44	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p5y	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p5z	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382p6m	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382pc25	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382pc39	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382pfe	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382pyo	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382pz4	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382pz5	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	proven	no	76382pz6	most rows	heads, hands, hips		print of 76382 with 1 of about 10 rows; the correct change is to use the rows of 76382
+E	probable	no	63208p91	fixed 0			1 of the 2 rows of the part without print
+E	probable	no	84638p* (6 prints)	fixed 0			1 of the 2 rows of the part without print
+E	probable	no	u9090p01	fixed 0			1 of the 2 rows of the part without print
+B	proven	no	2648	hinge 8 on	3464b		2648c01.dat: wheel at 21 -23.75 0; the wheel overlaps 1.60 to 1.75 LDU at each angle
+B	probable	no	52730	ball 0	77590		one OMR model only; 0 of 3 joined
+B	probable	no	92589	hinge 9 in	30179,60596,60599		HELP: fits inside these frames; no position in LDraw
+F	other class	no	18938	none on either part	18939		turntable or hinge pair: needs a new joint number
+F	other class	no	2855	none on either part	2856		turntable or hinge pair: needs a new joint number
+F	other class	no	48168	none on either part	48452		turntable or hinge pair: needs a new joint number
+F	other class	no	32273	none on either part	32274		turntable or hinge pair: needs a new joint number
+F	other class	no	99009	none on either part	99010		turntable or hinge pair: needs a new joint number
+F	other class	no	3403	none on either part	3404		turntable or hinge pair: needs a new joint number
+F	other class	no	61485	none on either part	60474		turntable or hinge pair: needs a new joint number
+F	other class	no	43045	none on either part	43056		turntable or hinge pair: needs a new joint number
+F	other class	no	98285	none on either part	98286		turntable or hinge pair: needs a new joint number
+F	other class	no	57894	no hinge			window frame: no glass with a joint found in the part list
+F	other class	no	60592	no hinge			window frame: no glass with a joint found in the part list
+F	other class	no	60593	no hinge			window frame: no glass with a joint found in the part list
+F	other class	no	60032	no hinge			window frame: no glass with a joint found in the part list
+F	other class	no	61345	no hinge			window frame: no glass with a joint found in the part list
+G	not this class	no	53400	both halves exist			track curve: the LDraw pose does not mate
+G	not this class	no	74747	both halves exist			track curve: the LDraw pose does not mate
+G	not this class	no	85976	both halves exist			track curve: the LDraw pose does not mate
+G	not this class	no	3241a	both halves exist			track curve: the LDraw pose does not mate
+G	not this class	no	6014bc01	both halves exist			with 4488; more than 3 LDU apart: the LDraw pose does not mate
+G	not this class	no	84772	both halves exist			with 80542: the LDraw pose does not mate
+-	not a gap	no	4132		60608		front holes are 56 LDU apart, the pane needs 60; only a keyword
+-	not a gap	no	27448		3679		overlap of 6 LDU
+-	not a gap	no	44570		18926		the free finger end is another joint
+-	not a gap	no	973		3626b		false flag of the rule (torso neck)
+-	not a gap	no	122c01		4288		false flag of the rule
+-	read by hand, no added joint proven	no	10303	h0in,h4on / -	60290		60290: 0 !KEYWORDS ⠿ Unicode U+283F (10303), set 40656, set 40722, set 40724
+-	read by hand, no added joint proven	no	18904c01	- / h32in	18905		18904c01: 0 !HELP 1 2 0 6.9 -40.2 1 0 0 0 1 0 0 0 1 18905.dat
+-	read by hand, no added joint proven	no	22253	f20in / f20in	6595		22253: 0 !HELP Almost identical to 6595 except axle hole
+-	read by hand, no added joint proven	no	23922	b1on / -	6141		23922: 0 !HELP 1 16 0 -28 -30 1 0 0 0 0 1 0 -1 0 6141.dat
+-	read by hand, no added joint proven	no	23922c01	b1on / -	6141		23922c01: 0 !HELP 1 57 0 -28 -30 1 0 0 0 0 1 0 -1 0 6141.dat
+-	read by hand, no added joint proven	no	24324	h27in / -	3069b		24324: 0 !HELP Place Book Content 3069b.dat at 8 0 -16
+-	read by hand, no added joint proven	no	24496	- / f1on	24504		24504: 0 !HELP this complements part 24496
+-	read by hand, no added joint proven	no	2656	h45on / -	98138		2656: 0 !HELP 1 4 16.5 58 -26.5 1 0 0 0 0 -1 0 1 0 98138.dat
+-	read by hand, no added joint proven	no	2657	h45in / -	98138		2657: 0 !HELP 1 4 38.5 58 -11.5 1 0 0 0 0 -1 0 1 0 98138.dat
+-	read by hand, no added joint proven	no	30153	- / h20in	43900		43900: 0 !HELP Crystal eye position: 1 36 12 -14.6 -23.4 0 -1 0 1 0 0 0 0 1 30153.dat
+-	read by hand, no added joint proven	no	30179	h9on / -	92589		92589: 0 !HELP fits inside door frames; 30179, 60596, 60599
+-	read by hand, no added joint proven	no	3626bp04	- / f1on	6023		6023: 0 !HELP 1 78 0 -26 0 1 0 0 0 1 0 0 0 1 3626bp04.dat
+-	read by hand, no added joint proven	no	37383	f15on / -	98138pt1		37383: 0 !HELP 1 16 0 0 -13.6 1 0 0 0 0 -1 0 1 0 98138pt1.dat
+-	read by hand, no added joint proven	no	3739	- / h4in	3820		3820: 0 !HELP The center of the bottom of the hand will be x, y+2.2259, z-9.3739
+-	read by hand, no added joint proven	no	3747a	- / b1in	4089		4089: 0 // underside notches (copied from 3747a.dat)
+-	read by hand, no added joint proven	no	3818	h0in,h4on / f1on	6023		6023: 0 !HELP 1 15 -15.613 8.863 0.122 0.983 -0.142 -0.117 0.184 0.76 0.623 0 -0.634 0.773 3818.dat
+-	read by hand, no added joint proven	no	3819	h0in,h4on / f1on	6023		6023: 0 !HELP 1 15 15.613 8.863 0.122 0.983 0.142 0.117 -0.184 0.76 0.623 0 -0.634 0.773 3819.dat
+-	read by hand, no added joint proven	no	3820	h4in / f1on	6023		6023: 0 !HELP 1 15 -21.95 16.088 -19.726 1 0 0 0 0.996 -0.088 0 0.088 0.996 3820.dat
+-	read by hand, no added joint proven	no	3842a	h5in / b1on	6075		3842a: 0 !KEYWORDS 383, 6075, 6083, astronaut, BrickLink 193a2, Castle, cosmonaut
+-	read by hand, no added joint proven	no	3842a	h5in / -	6083		3842a: 0 !KEYWORDS 383, 6075, 6083, astronaut, BrickLink 193a2, Castle, cosmonaut
+-	read by hand, no added joint proven	no	4132	h11on,h49on / h17in	60608		60608: 0 !KEYWORDS 4132, 60594, 60598, 60806
+-	read by hand, no added joint proven	no	4132	h11on,h49on / h17in	60614		60614: 0 !KEYWORDS 4132, 60594, 60598, 60806
+-	read by hand, no added joint proven	no	4132	h11on,h49on / h18in	86210		86210: 0 !KEYWORDS 4132, 60594, 60598, 60806, BrickLink 60603, Rebrickable 60603
+-	read by hand, no added joint proven	no	42289	h3in / h3in	42853		42853: 0 // Externally indistinguishable from the fast variant 42289
+-	read by hand, no added joint proven	no	4234	- / f5in	u9236c03		4234: 0 !HELP 45 LDU of Key is engaged in the Motor Wind-Up u9236c03 part
+-	read by hand, no added joint proven	no	44309	f7on / -	54086		54086: 0 !HELP Usage with 56145/44309:
+-	read by hand, no added joint proven	no	44309	f7on / -	61738		61738: 0 !HELP Usage with 56145/44309:
+-	read by hand, no added joint proven	no	51344	h28on / -	6126a		51344: 0 !HELP 1 38 -10 0 -68.8 0 .91355 -.40674 1 0 0 0 -.40674 -.91355 6126a.dat
+-	read by hand, no added joint proven	no	54086	- / f7in	54087		54086: 0 !HELP For wheels 54087 or 56145
+-	read by hand, no added joint proven	no	54086	- / f7in	56145		54086: 0 !HELP For wheels 54087 or 56145
+-	read by hand, no added joint proven	no	54087	f7in / -	61738		61738: 0 !HELP For wheels 54087 or 56145
+-	read by hand, no added joint proven	no	55982	f8in / -	62359		62359: 0 !HELP For Wheel 55982
+-	read by hand, no added joint proven	no	55982	f8in / -	62701		62701: 0 !HELP For Wheel 55982
+-	read by hand, no added joint proven	no	56145	f7in / -	61738		61738: 0 !HELP For wheels 54087 or 56145
+-	read by hand, no added joint proven	no	6015	f13on / f13on	87697		6015: 0 // Similar designs, 60700 and 87697
+-	read by hand, no added joint proven	no	6027	h20in / -	75174c01		75174c01: 0 // 1 16 0 -57.5 -61 1 0 0 0 1 0 0 0 1 6027.dat
+-	read by hand, no added joint proven	no	60596	h9on / -	92589		92589: 0 !HELP fits inside door frames; 30179, 60596, 60599
+-	read by hand, no added joint proven	no	60599	h9on / -	92589		92589: 0 !HELP fits inside door frames; 30179, 60596, 60599
+-	read by hand, no added joint proven	no	68577	f15on / -	98138pt1		68577: 0 !HELP 1 16 0 0 -29.6 1 0 0 0 0 -1 0 1 0 98138pt1.dat
+-	read by hand, no added joint proven	no	76382	f0on,f1in / f0on,f1in	973c01		973c01: 0 !KEYWORDS ldd partnumber 76382
+assembly	not connected after the patch, no claim	no	100943		3465ac01,3468c01		Technic Steering Wheel Bearing with 2 Towballs
+assembly	not connected after the patch, no claim	no	100943p01		3465ac01,3468c01		Technic Steering Wheel Bearing with 2 Towballs with Dark Bluish Grey Shaft Pattern
+assembly	not connected after the patch, no claim	no	10509		10352c01,10354c01		Animal Horse Poseable
+assembly	not connected after the patch, no claim	no	10509p01		10352c01,10354c01		Animal Horse Poseable with Black Bridle and White Blaze Pattern
+assembly	not connected after the patch, no claim	no	10509p02		10352c01,10354c01		Animal Horse Poseable with Dark Brown Bridle
+assembly	not connected after the patch, no claim	no	122c07		122c01,4288		Plate  2 x  2 with Red Wheels and Wheels 13 x 20 Solid Rubber
+assembly	not connected after the patch, no claim	no	12622		6157		Car Base  4 x 10 with Mudguards and Integral Plates with Wheel Pins
+assembly	not connected after the patch, no claim	no	12622p01		6157		Car Base  4 x 10 with Mudguards and Integral Light Bluish Grey Plates with Wheel Pins
+assembly	not connected after the patch, no claim	no	12622p02		6157		Car Base  4 x 10 with Mudguards and Integral Black Plates with Wheel Pins
+assembly	not connected after the patch, no claim	no	12884c01		12884,95344		Bucket  1 x  1 x  1 Cylindrical with Raised Handle
+assembly	not connected after the patch, no claim	no	12884c02		12884,95344		Bucket  1 x  1 x  1 Cylindrical with Hanging Handle
+assembly	not connected after the patch, no claim	no	14720		32523		Technic Beam  5 x  3 H-shaped
+assembly	not connected after the patch, no claim	no	15391c02		15391,6141		Minifig Gun Shooting Blaster with Dark Bluish Grey Trigger and Trans Orange Projectile
+assembly	not connected after the patch, no claim	no	15403c02		15403,6141		Plate  1 x  2 with Mini Shooting Blaster with Dark Bluish Grey Trigger and Trans Orange Projectile
+assembly	not connected after the patch, no claim	no	16360		973,3820		Minifig Torso with Dual Mould Arms and Hands
+assembly	not connected after the patch, no claim	no	16360p0v		16000p02,16001p02,3820		Minifig Torso with Dual Mould Arms and Hands with V-Neck Shirt and Green Creases Pattern
+assembly	not connected after the patch, no claim	no	18904c01		18904,18905,18906,4274		Animal Crocodile  4 x  9 (Complete)
+assembly	not connected after the patch, no claim	no	19001		44570,18926		Tipper Bucket 8 x 12 x  4.667 with Hinge Plate
+assembly	not connected after the patch, no claim	no	19001p01		44570,18926		Tipper Bucket 8 x 12 x  4.667 with Dark Bluish Grey Hinge Plate
+assembly	not connected after the patch, no claim	no	19071		19066c01,19079		Electric Power Functions 2.0 Hub with Battery Box
+assembly	not connected after the patch, no claim	no	19119c01		19119,3742		Plant Flower Stem with Bar and  6 Stems Green with  6 Flowers
+assembly	not connected after the patch, no claim	no	19119c02		19119,33291		Plant Flower Stem with Bar and  6 Stems Green with  6 Plates  1 x  1 Round with Tabs
+assembly	not connected after the patch, no claim	no	19475-f1		2947bc01,2944c01		Technic Pneumatic Cylinder  1 x  1 x  5 with  2 Ports with Stepped Outlets (Retracted)
+assembly	not connected after the patch, no claim	no	19475-f2		2947bc01,2944c01		Technic Pneumatic Cylinder  1 x  1 x  5 with  2 Ports with Stepped Outlets (Extended)
+assembly	not connected after the patch, no claim	no	19476-f1		u9145c01,21828c01		Technic Pneumatic Cylinder  1 x 11 with  2 Ports with Stepped Outlets (Retracted)
+assembly	not connected after the patch, no claim	no	19476-f2		u9145c01,21828c01		Technic Pneumatic Cylinder  1 x 11 with  2 Ports with Stepped Outlets (Extended)
+assembly	not connected after the patch, no claim	no	19478-f1		19466c01,19467c01		Technic Pneumatic Cylinder  2 x 11 with  2 Ports with Stepped Outlets (Retracted)
+assembly	not connected after the patch, no claim	no	19478-f2		19466c01,19467c01		Technic Pneumatic Cylinder  2 x 11 with  2 Ports with Stepped Outlets (Extended)
+assembly	not connected after the patch, no claim	no	19482-f1		2943bc01,2944c02		Technic Pneumatic Pump  1 x  1 x  6 with Stepped Outlet (Retracted)
+assembly	not connected after the patch, no claim	no	19482-f2		2943bc01,2944c02		Technic Pneumatic Pump  1 x  1 x  6 with Stepped Outlet (Extended)
+assembly	not connected after the patch, no claim	no	22167		24852c01,24854		Electric Powered Up 2 Port Battery Box
+assembly	not connected after the patch, no claim	no	22169		u9479c01,40940		Electric Control+ L Motor
+assembly	not connected after the patch, no claim	no	22172		41014c01,40940		Electric Control+ XL Motor
+assembly	not connected after the patch, no claim	no	23922c02		23922,6141		Minifig Gun Shooting Blaster with Socket Joint-8 with Dark Bluish Grey Trigger and Trans Orange Projectile
+assembly	not connected after the patch, no claim	no	2426c02		2426c01,u9068		Rack Winder  2 x  4 x  2 with Black Axle
+assembly	not connected after the patch, no claim	no	24855c01		24855,24866		Plant Flower Stem Green with Bar and Hole and  3 Plates  1 x  1 with  5 Petals
+assembly	not connected after the patch, no claim	no	24855c02		24855,32606		Plant Flower Stem Green with Bar and Hole and  3 Flowers with  7 Alternate Petals
+assembly	not connected after the patch, no claim	no	2518c01		2563a,2536a,2566b,2518,4032a,3062b		Plant Tree Palm with 7-Segmented Trunk Brown and Large Leaves
+assembly	not connected after the patch, no claim	no	2536c01		2563a,2536b,2566b,2518,4032a,3062b		~_Plant Tree Palm with 7-Segmented Trunk Brown and Large Leaves Green (Obsolete)
+assembly	not connected after the patch, no claim	no	2544c01		2544,87693		Minifig Hat Tricorne with White Plume (Complete)
+assembly	not connected after the patch, no claim	no	2574c01		7039		Motor Pull Back  4 x  9 x  2 with 2 Red Wheels with 4 Studs
+assembly	not connected after the patch, no claim	no	2580c01		2579,2580		Support  2 x  2 x  5 Lattice Pillar (Complete)
+assembly	not connected after the patch, no claim	no	2599a		59275a		Minifig Flippers Thin on Sprue
+assembly	not connected after the patch, no claim	no	26021c01		26021,24869		Train Base  4 x  5 Roller Coaster with Dark Bluish Grey Wheels
+assembly	not connected after the patch, no claim	no	26288c01-f1		26280c01,u9329		Technic Pneumatic Pump  2 x  2 with  3L Beam (Retracted)
+assembly	not connected after the patch, no claim	no	26288c01-f2		26280c01,u9329		Technic Pneumatic Pump  2 x  2 with  3L Beam (Extended)
+assembly	not connected after the patch, no claim	no	2648c01		2648,3464b		Container Lifting Grab Tool Half with Rubber_Black Grip and Red Wheel
+assembly	not connected after the patch, no claim	no	2648c01-f1		2648c01		Container Lifting Grab Tool - Closed
+assembly	not connected after the patch, no claim	no	2648c01-f2		2648c01		Container Lifting Grab Tool - Gripping
+assembly	not connected after the patch, no claim	no	2648c01-f3		2648c01		Container Lifting Grab Tool - Open
+assembly	not connected after the patch, no claim	no	2698c01		2703,2709,2704,2706,2702		Technic Action Figure (Complete)
+assembly	not connected after the patch, no claim	no	270c02		270c01,735		Train Base  6 x 12 Type 1 with Wheels and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	2793c01-f1		2793c03,2796c01		Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Retracted)
+assembly	not connected after the patch, no claim	no	2793c01-f2		2793c03,2796c01		Technic Pneumatic Cylinder  2 x  2 x  5 with 2 Ports (Extended)
+assembly	not connected after the patch, no claim	no	2797c01-f1		2797c03,2796c01		Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Retracted)
+assembly	not connected after the patch, no claim	no	2797c01-f2		2797c03,2796c01		Technic Pneumatic Pump  2 x  2 x  5 with Large Knob (Extended)
+assembly	not connected after the patch, no claim	no	280c01		280,735		Train Base  6 x 22 Type 2 with Buffers and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	2842c01		2726c01		Technic Control Centre I with Yellow/Red Buttons (Complete)
+assembly	not connected after the patch, no claim	no	2842c02		6625c01		Technic Control Centre II with Red/Grey Buttons (Complete)
+assembly	not connected after the patch, no claim	no	285c01		285,735		Train Base  6 x 16 Type 2 with Magnets (Complete)
+assembly	not connected after the patch, no claim	no	29084		29085c01,64417c01		Train Buffer Beam with Closed Buffer Bottom with Sealed Magnet (Type 3) (Complete)
+assembly	not connected after the patch, no claim	no	2985c01		2985,u9384c01,2984,2986ac01		Electric Technic Micromotor with Top and Bottom Holder and Grey Pulley
+assembly	not connected after the patch, no claim	no	30104		30104k01		Minifig Chain 17L with  17L Span Straight
+assembly	not connected after the patch, no claim	no	30114c01		30114,30126p01		Minifig Hair Long with Headband and Feathers (Complete)
+assembly	not connected after the patch, no claim	no	30187c01		6014bc01		Bike  3 Wheel Motorcycle with Light_Grey Motor and White Wheels
+assembly	not connected after the patch, no claim	no	30189c01		30189,30190c01		~Bike  3 Wheel Motorcycle Forks with White Wheel (Complete)
+assembly	not connected after the patch, no claim	no	30294c01		42284,42291		Rock  4 x  4 x  3
+assembly	not connected after the patch, no claim	no	30460c01		30460,87695		Animal Dinosaur Head Triceratops with White Horns
+assembly	not connected after the patch, no claim	no	32288c02		32289b,u9510		Electric Technic Motor 4.5V  6 x 17 x  5 with Light Grey Base Type 2
+assembly	not connected after the patch, no claim	no	3228ac01		3228a,3034		Train Track  4.5V Tapered Straight (Complete)
+assembly	not connected after the patch, no claim	no	3228ac02		3228a		Train Track  4.5V Tapered Straight (Complete w/o End Sleepers)
+assembly	not connected after the patch, no claim	no	3228bc01		3228b,4166a		Train Track  4.5V Slotted Straight (Complete)
+assembly	not connected after the patch, no claim	no	3228bc02		3228b,4166a		Train Track  4.5V Slotted Straight (Complete w/o End Sleepers)
+assembly	not connected after the patch, no claim	no	3229ac01		3230a,3229a		Train Track  4.5V Curved Tapered (Complete 1 Segment)
+assembly	not connected after the patch, no claim	no	3229ac04		3229ac01,3034		Train Track  4.5V Curved Tapered (Complete 4 Segments)
+assembly	not connected after the patch, no claim	no	3229bc01		3230b,3229b,4166a		Train Track  4.5V Curved Slotted (Complete 1 Segment)
+assembly	not connected after the patch, no claim	no	3229bc04		3229bc01,4166a		Train Track  4.5V Curved Slotted (Complete 4 Segments)
+assembly	not connected after the patch, no claim	no	3240ac01		3228b,4166a,3240a		Train Track 12V Slotted Straight with Conductive Centre Rail without Sockets (Complete)
+assembly	not connected after the patch, no claim	no	3240ac02		3228b,3240a,4166a		Train Track 12V Slotted Straight with Conductive Centre Rail without Sockets (Complete w/o End Sleepers)
+assembly	not connected after the patch, no claim	no	3240bc01		3228b,4166a,3240b		Train Track 12V Slotted Straight with Conductive Centre Rail with Sockets (Complete)
+assembly	not connected after the patch, no claim	no	3240bc02		3228b,3240b,4166a		Train Track 12V Slotted Straight with Conductive Centre Rail with Sockets (Complete without End Sleepers)
+assembly	not connected after the patch, no claim	no	3241ac01		3230b,3229b,4166a,3241a		Train Track 12V Slotted Curved (Complete 1 Segment)
+assembly	not connected after the patch, no claim	no	3241ac04		3241ac01,4166a		Train Track 12V Slotted Curved (Complete 4 Segments)
+assembly	not connected after the patch, no claim	no	32495c01		32495,32496		Technic Wheel Spindle Steering Arm (Complete)
+assembly	not connected after the patch, no claim	no	33048c01		33048,33057		Minifig Food Turkey with Legs (Complete)
+assembly	not connected after the patch, no claim	no	33172c01		33172,33183		Minifig Food Carrot with Green Leaves (Complete)
+assembly	not connected after the patch, no claim	no	33172c02		33172,33183		Minifig Food Carrot with Bright_Green Leaves (Complete)
+assembly	not connected after the patch, no claim	no	33172c03		33172,33183		Minifig Food Carrot with Lime Leaves (Complete)
+assembly	not connected after the patch, no claim	no	33172c04		33172,33183		Minifig Food Carrot with Reddish Brown Leaves (Complete)
+assembly	not connected after the patch, no claim	no	3403c01		3403,3404		Turntable  4 x  4 (Complete)
+assembly	not connected after the patch, no claim	no	3443ac02		735		Train Battery Box Car with Two Contact Holes, Red Switch Lever, Red Wheels and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	3443ac04		735		Train Battery Box Car with Two Contact Holes, Red Switch Lever, Black Wheels and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	3443bc02		735		Train Battery Box Car with Three Contact Holes, Red Switch Lever, Red Wheels and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	3443bc04		735		Train Battery Box Car with Three Contact Holes, Black Switch Lever, Black Wheels and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	3443bc06		735		Train Battery Box Car with Three Contact Holes, Red Switch Lever, Black Wheels and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	34993c01		35010,35007		Container 44 x 32 x 12 Box Bygglek
+assembly	not connected after the patch, no claim	no	35011c01		35011,34993c01		Container 44 x 32 x 12 Box Bygglek with Lid
+assembly	not connected after the patch, no claim	no	35016c01		35016,35014c01		Container 16 x 11 x  6 Box Bygglek with Lid
+assembly	not connected after the patch, no claim	no	35019c01		35019,35017c01		Container 22 x 16 x  6 Box Bygglek with Lid
+assembly	not connected after the patch, no claim	no	35020c01		35197,35195		Container 32 x 22 x 12 Box Bygglek
+assembly	not connected after the patch, no claim	no	35199c01		35199,35020c01		Container 32 x 22 x 12 Box Bygglek with Lid
+assembly	not connected after the patch, no claim	no	36752c01		36752a		Minifig Tool Wands on Sprue
+assembly	not connected after the patch, no claim	no	36752c02		36752a		Minifig Tool Wands on Sprue without Arch
+assembly	not connected after the patch, no claim	no	37312		u9461c01,u9462		Electric Powered Up Force Sensor
+assembly	not connected after the patch, no claim	no	3741ac01		3741a,3742		Plant Flower Stem Green with Three Flowers with 6 Petals Centre Upwards
+assembly	not connected after the patch, no claim	no	3741ac02		3741a,3742		Plant Flower Stem Green with Three Flowers with 6 Petals Centre Downwards
+assembly	not connected after the patch, no claim	no	3741ac03		3741a,33291		Plant Flower Stem Green with Three Flowers with 4 Petals
+assembly	not connected after the patch, no claim	no	3741ac04		3741a,95829		Plant Flower Stem Green with Three Roses
+assembly	not connected after the patch, no claim	no	3741ac05		3741a,95831		Plant Flower Stem Green with Three Flowers with  6 Rounded Petals
+assembly	not connected after the patch, no claim	no	3741ac06		3741a,95832		Plant Flower Stem Green with Three Flowers with  7 Petals
+assembly	not connected after the patch, no claim	no	3741c01		3741a,3742		~Plant Flower Stem with Three Flowers (Obsolete)
+assembly	not connected after the patch, no claim	no	3742c01		3742		Plant Flowers (4) on Sprue
+assembly	not connected after the patch, no claim	no	4022c01		4022,4023c01		Train Buffer Beam with Black Coupling Type 1 with Magnet in Coupled Position
+assembly	not connected after the patch, no claim	no	4022c02		4022,4023c02		Train Buffer Beam with Black Coupling Type 1 with Magnet in Uncoupled Position
+assembly	not connected after the patch, no claim	no	40359c01		40359a		Minifig Keys on Sprue
+assembly	not connected after the patch, no claim	no	40918-f1		u9487c01,62274c02		Technic Linear Actuator 12 x  2 x  2 (Contracted)
+assembly	not connected after the patch, no claim	no	40918-f2		u9487c01,62274c02		Technic Linear Actuator 12 x  2 x  2 (Extended)
+assembly	not connected after the patch, no claim	no	41475-f1		2909,2910		Technic Shock Absorber  9L Hard (Extended)
+assembly	not connected after the patch, no claim	no	41475-f2		2909,2910		Technic Shock Absorber  9L Hard (Compressed)
+assembly	not connected after the patch, no claim	no	4170c01		4171		Electric Light Prism  1 x  6 Holder (Complete)
+assembly	not connected after the patch, no claim	no	4180c03		4259		Brick  2 x  4 Black with Wheel Rim 10 x 17.4 with  4 Studs and Freestyle Pinhole
+assembly	not connected after the patch, no claim	no	41894c01		41894,41895,32496		Technic Steering Arm With 2 Ball Joints (Complete)
+assembly	not connected after the patch, no claim	no	43097-f1		u9559c01,62274c01		Technic Linear Actuator  8 x  2 x  2 Type 2 (Contracted)
+assembly	not connected after the patch, no claim	no	43097-f2		u9559c01,62274c01		Technic Linear Actuator  8 x  2 x  2 Type 2 (Extended)
+assembly	not connected after the patch, no claim	no	44658c01		44658		Minifig Knifes on Sprue
+assembly	not connected after the patch, no claim	no	4506c01		4506,87693		Minifig Forestman Cap with Small Red Plume (Complete)
+assembly	not connected after the patch, no claim	no	4616ac01		4616a,4617a		Brick  2 x  4 x  2 with Engine Cowling and Yellow Propeller, Black Pin
+assembly	not connected after the patch, no claim	no	4618c01		4618,4619		Figure Fuel Pump with Black Hose
+assembly	not connected after the patch, no claim	no	4629c01		4629,4628		Jack Assembly (Complete) Lowered
+assembly	not connected after the patch, no claim	no	4629c02		4629,4628		Jack Assembly (Complete) Raised
+assembly	not connected after the patch, no claim	no	46490c01		46434,46490c02		Technic Steering Wheel Bearing with Planetary Gear Reduction with Dark Bluish Grey Wheel Hub
+assembly	not connected after the patch, no claim	no	46564		45707,4518b		Forklift  4 x  7 x 7.667 with Black Rails (Complete)
+assembly	not connected after the patch, no claim	no	4719c01		4719,4720		Minifig Bicycle (Complete)
+assembly	not connected after the patch, no claim	no	4719c02		4719,4720,6141,3817c,3816c,3815b,973,3626bp01,3624,3818,3819,3820		Minifig Bicycle with Rider (Complete)
+assembly	not connected after the patch, no claim	no	47674c01		47675,47674,47676		Container Storage X-Pod (Complete, Clear Middle)
+assembly	not connected after the patch, no claim	no	48245c01		48245,71861		Bucket  2 x  2 with Raised Handle
+assembly	not connected after the patch, no claim	no	48245c02		48245,71861		Bucket  2 x  2 with Hanging Handle
+assembly	not connected after the patch, no claim	no	49242		58213		Electric Hub Mario
+assembly	not connected after the patch, no claim	no	49242p01		u9569p01c01,58213p01		Electric Hub Mario with Reddish Brown Hair, Light Nougat Face and Black Moustache Pattern
+assembly	not connected after the patch, no claim	no	49242p01c01		49242p01,67017p01,98138,58101p01		Electric Hub Mario with Hat and Blue Pants
+assembly	not connected after the patch, no claim	no	50163		48452,48168		~_Technic Turntable Type 2 (Complete) Black/Dark Stone (Obsolete)
+assembly	not connected after the patch, no claim	no	50859ac01		50862c01		Bike  2 Wheel Motorcycle Frame (Short Pins) with Light Bluish Grey Wheels
+assembly	not connected after the patch, no claim	no	50859bc01		50862c01		Bike  2 Wheel Motorcycle Frame (Long Pins) with Light Bluish Grey Wheels
+assembly	not connected after the patch, no claim	no	52258p01c01		52258,51344p01,40379,40395,40378,51874p01,30383,3022,51342,33085,3749,30553,6126a		Animal Dragon Body Hungarian Horntail with Pattern (Complete)
+assembly	not connected after the patch, no claim	no	53400c04		53400		Train Track 6 Studs Wide Curved (Complete 4 Segments)
+assembly	not connected after the patch, no claim	no	53450c01		53450,53451		Minifig Helmet Viking with White Horns (Complete)
+assembly	not connected after the patch, no claim	no	53793		55968,53793c00		Electric Mindstorms NXT Touch Sensor (Button Not Pressed)
+assembly	not connected after the patch, no claim	no	53793c01		55968,53793c00		Electric Mindstorms NXT Touch Sensor (Button Pressed)
+assembly	not connected after the patch, no claim	no	53934p01c01		53933p01,53934p01		Rock  4 x  4 x  3 with Dark Bluish Grey Upper Top and Lower Bottom (Complete)
+assembly	not connected after the patch, no claim	no	5429		32523		Technic Wishbone Suspension Arm 13 x  6 x  3
+assembly	not connected after the patch, no claim	no	54675		u9367c01,u9363p01		Electric Powered Up Large Angular Motor with Medium Azure Back
+assembly	not connected after the patch, no claim	no	54675c01		u9367c01,u9363p01		Electric Powered Up Large Angular Motor with Medium Azure Back with Coiled Cable
+assembly	not connected after the patch, no claim	no	54696p01		u9364c01,u9363p01		Electric Powered Up Medium Angular Motor with Medium Azure Back and Hub Pattern
+assembly	not connected after the patch, no claim	no	54696p01c01		u9364c01,u9363p01		Electric Powered Up Medium Angular Motor with Medium Azure Back and Hub with Coiled Cable
+assembly	not connected after the patch, no claim	no	54696p02		u9364c02,u9363p01		Electric Powered Up Medium Angular Motor with Light Bluish Grey Back and Hub Pattern
+assembly	not connected after the patch, no claim	no	60169		60169k01		Minifig Chain 16L with  16L Span Straight
+assembly	not connected after the patch, no claim	no	61485c01		61485,60474		Turntable  4 x  4 x  0.667 (Complete)
+assembly	not connected after the patch, no claim	no	61927-f1		62271c01,62274c01		Technic Linear Actuator  8 x  2 x  2 (Contracted)
+assembly	not connected after the patch, no claim	no	61927-f2		62271c01,62274c01		Technic Linear Actuator  8 x  2 x  2 (Extended)
+assembly	not connected after the patch, no claim	no	6246		55295,55296,55297,55298,55299,55300		Minifig Tool Mechanical, 6 on Sprue
+assembly	not connected after the patch, no claim	no	6260c01		3626bpaq,6260,6266,6265		Minifig Skeleton (Shortcut)
+assembly	not connected after the patch, no claim	no	63144-f1		32181c05,32183c02		Technic Shock Absorber 10L Damped without Spring (Extended)
+assembly	not connected after the patch, no claim	no	63144-f2		32181c05,32183c02		Technic Shock Absorber 10L Damped without Spring (Compressed)
+assembly	not connected after the patch, no claim	no	64022		88492,88493		Train Track Flexible Segment (Complete, Straight)
+assembly	not connected after the patch, no claim	no	64022c01		88492,88493		Train Track Flexible Segment (Complete, Bent Left)
+assembly	not connected after the patch, no claim	no	64022c02		88492,88493		Train Track Flexible Segment (Complete, Bent Right)
+assembly	not connected after the patch, no claim	no	64452		64779c01,64835c01		Animal Cow
+assembly	not connected after the patch, no claim	no	64452p01		64779c01,64835p01c01		Animal Cow with Head with Blaze, Muzzle and Eye Pattern
+assembly	not connected after the patch, no claim	no	64452p02		64779p01c01,64835p02c01		Animal Cow with Black Spots and Black Head with White Blaze Pattern
+assembly	not connected after the patch, no claim	no	65414c01		65414,65413,6589		Technic Differential with Red 28 Tooth Drive Gear and Tan Satellites
+assembly	not connected after the patch, no claim	no	66821-f1		66821k01		Bracelet 25L with 14 x  2 Studs (Formed Straight)
+assembly	not connected after the patch, no claim	no	66821-f2		66821k01		Bracelet 25L with 14 x  2 Studs (Formed Looped)
+assembly	not connected after the patch, no claim	no	67100-f1		67100k01		Minifig Weapon Nunchaku (Straight)
+assembly	not connected after the patch, no claim	no	67100p01-f1		67100p01k01		Minifig Weapon Nunchaku with Black Handles (Straight)
+assembly	not connected after the patch, no claim	no	67196-f1		67196k01		Bracelet 24.5L with 14 x  1 Studs (Formed Straight)
+assembly	not connected after the patch, no claim	no	67196-f2		67196k01		Bracelet 24.5L with 14 x  1 Studs (Formed Looped)
+assembly	not connected after the patch, no claim	no	67498-f1		69633c01,69635		Technic Shock Absorber 18L (Extended)
+assembly	not connected after the patch, no claim	no	67498-f2		69633c01,69635		Technic Shock Absorber 18L (Compressed)
+assembly	not connected after the patch, no claim	no	68488		63565c01,u9534p01c01		Electric Powered Up Small Angular Motor with Medium Azure Back
+assembly	not connected after the patch, no claim	no	685p01c01		685p01,795		Maxifig Head (Complete) with Face Pattern
+assembly	not connected after the patch, no claim	no	69730		u9367c02,u9363p02		Electric Powered Up Large Angular Motor with Dark Bluish Grey Back
+assembly	not connected after the patch, no claim	no	69754c01		69754,98138		Plate  1 x  2 with Mini Shooting Blaster Type 2 with Dark Bluish Grey Trigger and Round Tile
+assembly	not connected after the patch, no claim	no	69767c01		69767,98138		Projectile Launcher with Bar with Dark Bluish Grey Trigger and Round Tile
+assembly	not connected after the patch, no claim	no	69963c01		69963,69964		Car Wheel Holder Plate  2 x  4 with Black Axle for Tilt Steering
+assembly	not connected after the patch, no claim	no	71427		u9346c01,u9345		Electric Technic Mini-Motor  9V
+assembly	not connected after the patch, no claim	no	72631		2973c01,2975		Electric Brick  2 x  4 Sensor Touch
+assembly	not connected after the patch, no claim	no	72631c01		72631,6625c01		Electric Brick  2 x  4 Sensor Touch with Short Cable, Black Contact Brick
+assembly	not connected after the patch, no claim	no	72631c02		72631,6625c01		Electric Brick  2 x  4 Sensor Touch with Long Cable and Contact Brick
+assembly	not connected after the patch, no claim	no	72632		2976c01,2978		Electric Brick  2 x  4 x  1.667 Sensor Rotation
+assembly	not connected after the patch, no claim	no	72632c01		72632,6625c01		Electric Brick  2 x  4 x  1.667 Sensor Rotation with Short Cable, Black Contact Brick
+assembly	not connected after the patch, no claim	no	72632c02		72632,6625c01		Electric Brick  2 x  4 x  1.667 Sensor Rotation with Long Cable and Contact Brick
+assembly	not connected after the patch, no claim	no	72633c01		72633,6625c01		Electric Brick  2 x  3 Sensor Temperature with Short Cable, Black Contact Brick
+assembly	not connected after the patch, no claim	no	72633c02		72633,6625c01		Electric Brick  2 x  3 Sensor Temperature with Long Cable and Contact Brick
+assembly	not connected after the patch, no claim	no	72634c01		72634,6625c01		Electric Brick  2 x  4 x  1.333 Sensor Light with Short Cable, Black Contact Brick
+assembly	not connected after the patch, no claim	no	72634c02		72634,6625c01		Electric Brick  2 x  4 x  1.333 Sensor Light with Long Cable and Contact Brick
+assembly	not connected after the patch, no claim	no	73162		4257		Duplo Brick  2 x  4 x  2 with Rounded Ends with Movable Eyes
+assembly	not connected after the patch, no claim	no	73162p01		4257p01		Duplo Brick  2 x  4 x  2 with Rounded Ends with Movable Eyes with Black Pupil Pattern
+assembly	not connected after the patch, no claim	no	73264		4350,4351		Electric 4.5V  3 C-Cell Battery Box
+assembly	not connected after the patch, no claim	no	73264c01		73264,73261		Electric 4.5V  3 C-Cell Battery Box with Polarity Switch
+assembly	not connected after the patch, no claim	no	73590a		752		Hose Flexible  8.5L without Tabs
+assembly	not connected after the patch, no claim	no	73590ap01		752		Hose Flexible  8.5L without Tabs with Black Ends Pattern
+assembly	not connected after the patch, no claim	no	73590b		750		Hose Flexible  8.5L with Tabs
+assembly	not connected after the patch, no claim	no	73590bp01		750		Hose Flexible  8.5L with Tabs with Black Ends Pattern
+assembly	not connected after the patch, no claim	no	73696c01		3795,3034,73112,3245bp01		Train Track 12V Slotted Point Left Manual (Straight)
+assembly	not connected after the patch, no claim	no	73696c02		3795,3034,73112,3245bp01		Train Track 12V Slotted Point Left Manual (Branching)
+assembly	not connected after the patch, no claim	no	73696c03		3795,3034,70026,3245bp01		Train Track 12V Slotted Point Left Electric (Straight)
+assembly	not connected after the patch, no claim	no	73696c04		3795,3034,70026,3245bp01		Train Track 12V Slotted Point Left Electric (Branching)
+assembly	not connected after the patch, no claim	no	73697c01		3795,3034,73112,3245bp01		Train Track 12V Slotted Point Right Manual (Straight)
+assembly	not connected after the patch, no claim	no	73697c02		3795,3034,73112,3245bp01		Train Track 12V Slotted Point Right Manual (Branching)
+assembly	not connected after the patch, no claim	no	73697c03		3795,3034,70026,3245bp01		Train Track 12V Slotted Point Right Electric (Straight)
+assembly	not connected after the patch, no claim	no	73697c04		3795,3034,70026,3245bp01		Train Track 12V Slotted Point Right Electric (Branching)
+assembly	not connected after the patch, no claim	no	736c02		736c01,735		Train Base  6 x 16 Type 1 with Wheels and Magnets (Complete)
+assembly	not connected after the patch, no claim	no	73828		73828k03		Plant Vine with  8 Thorns 10L
+assembly	not connected after the patch, no claim	no	74650c01		2847c02,2846		Electric 9V Battery Box  4 x 14 x  4 with Dark Grey Bottom
+assembly	not connected after the patch, no claim	no	74650c02		2847c02,2846		Electric 9V Battery Box  4 x 14 x  4 with Yellow Bottom
+assembly	not connected after the patch, no claim	no	74650c03		2847c02,2846		Electric 9V Battery Box  4 x 14 x  4 with Dark Bluish Grey Bottom
+assembly	not connected after the patch, no claim	no	74741-f1		2909,2910		Technic Shock Absorber  9L Soft (Extended)
+assembly	not connected after the patch, no claim	no	74741-f2		2909,2910		Technic Shock Absorber  9L Soft (Compressed)
+assembly	not connected after the patch, no claim	no	74747c04		74747		Train Track  9V Curved (Complete 4 Segments)
+assembly	not connected after the patch, no claim	no	74982-f1		2943ac01,2944c02		Technic Pneumatic Pump  1 x  1 x  5.5 (Retracted)
+assembly	not connected after the patch, no claim	no	74982-f2		2943ac01,2944c02		Technic Pneumatic Pump  1 x  1 x  5.5 (Extended)
+assembly	not connected after the patch, no claim	no	75174c01		75174,6128,6127,6028,6027,6133,6126a		Animal Dragon with Red Wings (Complete)
+assembly	not connected after the patch, no claim	no	75174p01c01		75174p01,6128,6127,45106p01,43900,30153,6133,6126a		Animal Dragon Oriental w. Chr.Gold Head and Tr.Red Wings (Comp.)
+assembly	not connected after the patch, no claim	no	75214		6551c01,6552		Electric Technic Pole Reverser with Dark Grey Bottom
+assembly	not connected after the patch, no claim	no	75348-f1		2909,2910		Technic Shock Absorber  9L Medium Hard (Extended)
+assembly	not connected after the patch, no claim	no	75348-f2		2909,2910		Technic Shock Absorber  9L Medium Hard (Compressed)
+assembly	not connected after the patch, no claim	no	75541c01-f1		75541-f1,2866		Train Track  9V Point Right Straight with Yellow Lever
+assembly	not connected after the patch, no claim	no	75541c01-f2		75541-f2,2866		Train Track  9V Point Right Branching with Yellow Lever
+assembly	not connected after the patch, no claim	no	75542c01-f1		75542-f1,2866		Train Track  9V Point Left Straight with Yellow Lever
+assembly	not connected after the patch, no claim	no	75542c01-f2		75542-f2,2866		Train Track  9V Point Left Branching with Yellow Lever
+assembly	not connected after the patch, no claim	no	75652		6625c01		Electric Bricks  2 x  2 x  0.667 Extension Wire
+assembly	not connected after the patch, no claim	no	75815		6637c01,6639		Electric Technic Fiber Optics Element
+assembly	not connected after the patch, no claim	no	75972		32021p01c02,32023		Electric Code Pilot with Code Pilot and Button Description Pattern with Battery Cover
+assembly	not connected after the patch, no claim	no	75973		32026c01,32027		Electric Brick  2 x  3 Sensor Touch
+assembly	not connected after the patch, no claim	no	75973c02		32026c01,32027		Electric Brick  2 x  3 Sensor Touch with Yellow Button (10kOhm)
+assembly	not connected after the patch, no claim	no	75973c03		32026c01,32027		Electric Brick  2 x  3 Sensor Touch with Red Button (12kOhm)
+assembly	not connected after the patch, no claim	no	75973c04		32026c01,32027		Electric Brick  2 x  3 Sensor Touch with White Button (15kOhm)
+assembly	not connected after the patch, no claim	no	76320-f1		32181c05,32183c02		Technic Shock Absorber 10L Damped (Extended)
+assembly	not connected after the patch, no claim	no	76320-f2		32181c05,32183c02		Technic Shock Absorber 10L Damped (Compressed)
+assembly	not connected after the patch, no claim	no	76382p0033		3820		Minifig Torso with Arms and Medium Brown Hands with ST Bright Light Orange Starfleet Duty Uniform (2360s Variant) Pattern
+assembly	not connected after the patch, no claim	no	76382p0z		3818,3819,3820		Minifig Torso with Arms and Hands with Belt, Pouch, Knife, Scabbard and Earth Power Emblem Pattern
+assembly	not connected after the patch, no claim	no	76382p6o		3818,3819,3820		Minifig Torso with Arms and Hands with Retro Spacesuit with White Light and Green Buttons Pattern
+assembly	not connected after the patch, no claim	no	76382pc42		3818,3819,3820		Minifig Torso with Arms and Hands with Kimono Pattern
+assembly	not connected after the patch, no claim	no	76382pc7c		3818,3819,3820		Minifig Torso with Arms and Hands with Knit Argyle Sweater Vest with Dark Green Bow Tie Pattern
+assembly	not connected after the patch, no claim	no	76382ptg		3818,3819,3820		Minifig Torso with Arms and Hands with Leather Jacket with Thick White Zippers Pattern
+assembly	not connected after the patch, no claim	no	76382puh		3818,3819,3820		Minifig Torso with Arms and Hands with Diagonal Lower Pockets, Pen, Sweater and Orange Stripes Pattern
+assembly	not connected after the patch, no claim	no	76382pv0		3820		Minifig Torso with Arms and Hands with ST Red Starfleet Duty Uniform (2360s Variant) Pattern
+assembly	not connected after the patch, no claim	no	76382pv1		3820		Minifig Torso with Arms and Tan Hands with ST Bright Light Orange Starfleet Duty Uniform (2360s Variant) Pattern
+assembly	not connected after the patch, no claim	no	76382pv2		3820		Minifig Torso with Arms and Hands with ST Dark Azure Starfleet Duty Uniform (2360s Variant) Pattern
+assembly	not connected after the patch, no claim	no	76382pv3		3818,3819,3820		Minifig Torso with Arms and Hands with ST Uniform Vest with Starfleet Combadge and Light Nougat Neck Pattern
+assembly	not connected after the patch, no claim	no	76382pv4		3820		Minifig Torso with Arms and Hands with ST Bright Light Orange Starfleet Duty Uniform and Silver Klingon Baldrik Pattern
+assembly	not connected after the patch, no claim	no	76382pyc		3818,3819,3820		Minifig Torso with Arms and Hands with Race Suit with Scuderia Ferrari Logos and Tricolor Stripes Pattern
+assembly	not connected after the patch, no claim	no	76382pyh		3818,3819,3820		Minifig Torso with Arms and Hands with Race Suit with Ferrari FXXK Logos Pattern
+assembly	not connected after the patch, no claim	no	76407		30488,30491		Minifig Stand with Spring and Hinge Pin
+assembly	not connected after the patch, no claim	no	76407p01		30488,30491		Minifig Stand with Spring and Green Hinge Pin Pattern
+assembly	not connected after the patch, no claim	no	76421		32273,32274		Technic Turntable  5 x  5 (Complete)
+assembly	not connected after the patch, no claim	no	77127p01		u9324p01c01,58213p01		Electric Hub Luigi with Reddish Brown Hair, Light Nougat Face and Black Moustache Pattern
+assembly	not connected after the patch, no claim	no	77127p01c01		77127p01,77710p01,98138,77873p01		Electric Hub Luigi with Hat and Dark Blue Pants
+assembly	not connected after the patch, no claim	no	792c03		795		Brick  2 x  2 Arm Holder with Hole and 2 Arms (Complete)
+assembly	not connected after the patch, no claim	no	79717p01-f1		80022,80021		Technic Shock Absorber  9L Thick with Blue Fake Spring (Extended)
+assembly	not connected after the patch, no claim	no	79717p01-f2		80022,80021		Technic Shock Absorber  9L Thick with Blue Fake Spring (Compressed)
+assembly	not connected after the patch, no claim	no	79717p02-f1		80022,80021		Technic Shock Absorber  9L Thick with Red Fake Spring (Extended)
+assembly	not connected after the patch, no claim	no	79717p02-f2		80022,80021		Technic Shock Absorber  9L Thick with Red Fake Spring (Compressed)
+assembly	not connected after the patch, no claim	no	79717p03-f1		80022,80021		Technic Shock Absorber  9L Thick with Yellow Fake Spring (Extended)
+assembly	not connected after the patch, no claim	no	79717p03-f2		80022,80021		Technic Shock Absorber  9L Thick with Yellow Fake Spring (Compressed)
+assembly	not connected after the patch, no claim	no	79717p04-f1		80022,80021		Technic Shock Absorber  9L Thick with Black Fake Spring (Extended)
+assembly	not connected after the patch, no claim	no	79717p04-f2		80022,80021		Technic Shock Absorber  9L Thick with Black Fake Spring (Compressed)
+assembly	not connected after the patch, no claim	no	80910		6536		Technic Cross Block  2 x  4 Split (Pin/Axle/Axle/Pin)
+assembly	not connected after the patch, no claim	no	827		870,874		Tractor Chassis with Steering Wheel and Steering Linkage
+assembly	not connected after the patch, no claim	no	84772p01c01		84772p01,80542		Wheel 20 x 62 Motorcycle Solid with White Outer Rim Pattern with Tyre 20 / 33 x 62 Motorcycle
+assembly	not connected after the patch, no claim	no	85825		24852c02,24854		Electric Powered Up 2 Port Battery Box with Screw Opening
+assembly	not connected after the patch, no claim	no	85976c02		85976		Train Track 4 Studs Wide Curved (Complete 2 Segments)
+assembly	not connected after the patch, no claim	no	861c01		3228a,3034,861		Train Track 12V Tapered Straight (Complete)
+assembly	not connected after the patch, no claim	no	861c02		3228a,861		Train Track 12V Tapered Straight (Complete w/o End Sleepers)
+assembly	not connected after the patch, no claim	no	862ac01		3228b,4166a,862a		Train Track 12V Slotted Straight with Isolation (Complete)
+assembly	not connected after the patch, no claim	no	866c01		3230a,3229a,866		Train Track 12V Curved Tapered (Complete 1 Segment)
+assembly	not connected after the patch, no claim	no	866c04		866c01,3034		Train Track 12V Curved Tapered (Complete 4 Segments)
+assembly	not connected after the patch, no claim	no	91994		91968c01,64417c01		Train Buffer Beam with Open Buffer Bottom with Sealed Magnet (Type 2) (Complete)
+assembly	not connected after the patch, no claim	no	92198c01		92255,55298,33291		Figure Friends Girl/Woman Template
+assembly	not connected after the patch, no claim	no	92198p01c08		11407p01,15284p01		_Figure Friends Stephanie with Magenta Wrap-around Skirt, Lime Top with White Stripes, Dark Pink Visor
+assembly	not connected after the patch, no claim	no	92198p01c09		11407p02,92255		_Figure Friends Stephanie with Magenta Wrap-around Skirt, Lime Top with White Stripes, Sunglasses
+assembly	not connected after the patch, no claim	no	92198p01c11		11403p02,92255		_Figure Friends Stephanie with Dark Pink Shorts, White Top with Outlined Stars
+assembly	not connected after the patch, no claim	no	92198p07c01		11407p01,92198p07,92255		_Figure Friends Maya with Wrap-Around Skirt, White Vest Top
+assembly	not connected after the patch, no claim	no	92198p09c01		11408p01,87991		_Figure Friends Andrew with Dark Blue Cropped Trousers, Bright Light Blue Polo Shirt
+assembly	not connected after the patch, no claim	no	92198p09c02		11408p01,11303c01		_Figure Friends Andrew with Dark Blue Cropped Trousers, Bright Light Blue Polo Shirt, Blue Cap with Headphones
+assembly	not connected after the patch, no claim	no	92198p10c01		11408p02,87991		_Figure Friends Matthew with Dark Blue Trousers, Bright Green Polo Shirt
+assembly	not connected after the patch, no claim	no	92198p10c02		11408p02,62810		_Figure Friends Robert with Dark Blue Trousers, Bright Green Polo Shirt
+assembly	not connected after the patch, no claim	no	92198p15c01		11403p04,11605		_Figure Friends Emily Jones with Sand Blue Shorts, White Top with Blue Stripes
+assembly	not connected after the patch, no claim	no	92198p15c02		11403p04,11605		_Figure Friends Emily Jones with Sand Blue Shorts, White Top with Blue Stripes, Dark Blue Cape
+assembly	not connected after the patch, no claim	no	92240c01		62810,33120,3899		Figure Friends Male Template
+assembly	not connected after the patch, no claim	no	92338-f1		30104k01		Minifig Chain  6L with  6L Span Straight
+assembly	not connected after the patch, no claim	no	92338-f2		30104k01		Minifig Chain  6L with  6L Span Catenary
+assembly	not connected after the patch, no claim	no	92693c01-f1		92693c01,92695,92696		Technic Linear Actuator  4 x  1 x  1 (Contracted)
+assembly	not connected after the patch, no claim	no	92693c01-f2		92693c01,92695,92696		Technic Linear Actuator  4 x  1 x  1 (Extended)
+assembly	not connected after the patch, no claim	no	92715c01		92715,92716		Conveyor Belt  4 x 16 with Rubber Black Belt and Orange Drive Axles
+assembly	not connected after the patch, no claim	no	948cc01		3795,3034,3062b		Train Track  4.5V Point Type 2 Slotted Left (Straight)
+assembly	not connected after the patch, no claim	no	948cc02		3795,3034,3062b		Train Track  4.5V Point Type 2 Slotted Left (Branching)
+assembly	not connected after the patch, no claim	no	949cc01		3795,3034,3062b		Train Track  4.5V Point Type 2 Slotted Right (Straight)
+assembly	not connected after the patch, no claim	no	949cc02		3795,3034,3062b		Train Track  4.5V Point Type 2 Slotted Right (Branching)
+assembly	not connected after the patch, no claim	no	95292-f1		2909,2910		Technic Shock Absorber  9L Extra Hard (Extended)
+assembly	not connected after the patch, no claim	no	95292-f2		2909,2910		Technic Shock Absorber  9L Extra Hard (Compressed)
+assembly	not connected after the patch, no claim	no	95343c01		95343,95344		Bucket  1 x  1 x  1 Conical with Raised Handle
+assembly	not connected after the patch, no claim	no	95343c02		95343,95344		Bucket  1 x  1 x  1 Conical with Hanging Handle
+assembly	not connected after the patch, no claim	no	95648		99385c01,99386		Electric Mindstorms EV3 Touch Sensor
+assembly	not connected after the patch, no claim	no	95658		99550c01,99617c01		Electric Mindstorms EV3 Large Motor
+assembly	not connected after the patch, no claim	no	958c01		957,958		Umbrella  8 x  8 with Square Tabs with Round Base (Complete)
+assembly	not connected after the patch, no claim	no	99249c01		99249,3742		Plant Flower Stem with Bar Green with  3 Flowers
+assembly	not connected after the patch, no claim	no	99249c02		99249,95829		Plant Flower Stem with Bar Green with  3 Roses
+assembly	not connected after the patch, no claim	no	99249c03		99249,95831		Plant Flower Stem with Bar Green with  3 Flowers with  6 Rounded Petals
+assembly	not connected after the patch, no claim	no	99498		10130c01,10152		Electric Power Functions Servo Motor
+assembly	not connected after the patch, no claim	no	99499		10089c01,10095		Electric Power Functions Large Motor
+assembly	not connected after the patch, no claim	no	t1042c01		t1043		| Rotacaster Holonomic Wheel 48mm
+assembly	not connected after the patch, no claim	no	t1064c02		t1064c01,t1063		| Circuit Cubes Cubit Motor
+assembly	not connected after the patch, no claim	no	u9132c05		3641		~Axle Steel  4 x  72 LDU with Two Wheels  4 x  8 with Tyres  6/ 50 x  8 Offset Tread
+assembly	not connected after the patch, no claim	no	u9156c01		55205c01,55209		Electric Sound Brick  2 x  4 x  2 with Grey Button
+assembly	not connected after the patch, no claim	no	u9156c02		55205c01,55209		Electric Sound Brick  2 x  4 x  2 with Orange Button
+assembly	not connected after the patch, no claim	no	u9158		54929c01,54931		Electric Light Brick  2 x  3 x  1.333
+assembly	not connected after the patch, no claim	no	u9230c01		3228b,3240c,4169,4168,70026,3245bp02		Train Track 12V Decoupler Electric (Inactive)
+assembly	not connected after the patch, no claim	no	u9230c02		3228b,3240c,4169,4168,70026,3245bp02		Train Track 12V Decoupler Electric (Active)
+assembly	not connected after the patch, no claim	no	u9236c02		7039		Motor Windup  4 x 10 x  3 with Red Wheels
+assembly	not connected after the patch, no claim	no	u9236c03		u9236c02,4234		Motor Windup  4 x 10 x  3 with Red Wheels and Red Key
+assembly	not connected after the patch, no claim	no	u9384c01		u9384c02,u9386		Electric Technic Micromotor (Complete)
+assembly	not connected after the patch, no claim	no	u9597		u9598,u9599		Electric Brick  2 x  3 Sensor Light 4.5V
